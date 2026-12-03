@@ -1,0 +1,238 @@
+2026-11-30 02:06:11,876 | INFO | Event tuning device: NVIDIA GeForce RTX 3050 6GB Laptop GPU; VRAM 6.00 GiB.
+2026-11-30 02:06:14,024 | INFO | epoch=1 train_huber=0.222743 val_MAE=18.65155% precision=bfloat16
+2026-11-30 02:06:14,041 | INFO | Synthetic CUDA smoke passed on NVIDIA GeForce RTX 3050 6GB Laptop GPU: validation MAE=18.6516%.
+2026-11-30 02:06:57,641 | INFO | Event tuning device: NVIDIA GeForce RTX 3050 6GB Laptop GPU; VRAM 6.00 GiB.
+2026-11-30 02:06:59,035 | INFO | Fetching/backfilling prices for 51/51 instruments from 1995-11-03; cached data remain available if a provider request fails.
+2026-11-30 02:07:11,138 | INFO | Built 4,067 event-instrument samples from 155 input rows; date range 2008-01-21 to 2026-11-05; five-session return mean 0.442%, median 0.177%.
+2026-11-30 02:07:53,347 | INFO | Event tuning device: NVIDIA GeForce RTX 3050 6GB Laptop GPU; VRAM 6.00 GiB.
+2026-11-30 02:07:55,226 | INFO | Fetching/backfilling prices for 50/51 instruments from 1995-11-03; cached data remain available if a provider request fails.
+2026-11-30 02:08:05,406 | INFO | Built 4,067 event-instrument samples from 155 input rows; date range 2008-01-21 to 2026-11-05; five-session return mean 0.442%, median 0.177%.
+2026-11-30 02:08:05,652 | INFO | Dataset saved: 4067 samples, train=3133/test=832 (70:30 by event date before a 5-session boundary purge), inner tuning train=2428/validation=705.
+2026-11-30 02:08:06,842 | INFO | Optuna TPE study nifty50_event_tpe_c488b235c9: completed=0/30, one inner chronological validation block, test period excluded; device=NVIDIA GeForce RTX 3050 6GB Laptop GPU.
+2026-11-30 02:08:16,152 | INFO | trial=0 best_epoch=2 val_MAE=3.6449% val_RMSE=5.0886% direction_hit_rate=58.4% params={'embed_dim': 32, 'num_heads': 1, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.05617534828874074, 'learning_rate': 0.0027652378632447693, 'batch_size': 16, 'weight_decay': 3.549878832196506e-06}
+2026-11-30 02:08:16,316 | INFO | Trial 0 state=COMPLETE value=0.036449309438467026
+2026-11-30 02:08:19,564 | INFO | trial=1 best_epoch=7 val_MAE=3.9186% val_RMSE=5.2871% direction_hit_rate=55.0% params={'embed_dim': 32, 'num_heads': 2, 'ff_dim': 128, 'num_layers': 2, 'dropout': 0.10990213464750792, 'learning_rate': 0.0008050384505270122, 'batch_size': 64, 'weight_decay': 3.247673570627449e-06}
+2026-11-30 02:08:19,714 | INFO | Trial 1 state=COMPLETE value=0.039185937494039536
+2026-11-30 02:08:24,643 | INFO | trial=2 best_epoch=8 val_MAE=3.6313% val_RMSE=5.0526% direction_hit_rate=64.7% params={'embed_dim': 64, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.06031655633456552, 'learning_rate': 0.002346787531982523, 'batch_size': 32, 'weight_decay': 3.632486956676606e-05}
+2026-11-30 02:08:24,801 | INFO | Trial 2 state=COMPLETE value=0.036312829703092575
+2026-11-30 02:08:27,783 | INFO | trial=3 best_epoch=10 val_MAE=3.8048% val_RMSE=5.2864% direction_hit_rate=58.3% params={'embed_dim': 64, 'num_heads': 2, 'ff_dim': 64, 'num_layers': 1, 'dropout': 0.06356818667316143, 'learning_rate': 0.0004826676078282908, 'batch_size': 64, 'weight_decay': 1.1756010900231857e-05}
+2026-11-30 02:08:27,942 | INFO | Trial 3 state=COMPLETE value=0.03804825246334076
+2026-11-30 02:08:36,092 | INFO | trial=4 best_epoch=3 val_MAE=3.6093% val_RMSE=5.1022% direction_hit_rate=59.7% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.26205720315428516, 'learning_rate': 0.001440154062315527, 'batch_size': 16, 'weight_decay': 2.2264204303769692e-06}
+2026-11-30 02:08:36,242 | INFO | Trial 4 state=COMPLETE value=0.03609315678477287
+2026-11-30 02:08:38,428 | INFO | trial=5 best_epoch=5 val_MAE=3.8174% val_RMSE=5.2865% direction_hit_rate=59.6% params={'embed_dim': 16, 'num_heads': 4, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.08587827378149052, 'learning_rate': 0.001379974163704003, 'batch_size': 64, 'weight_decay': 3.0296104428212496e-05}
+2026-11-30 02:08:38,606 | INFO | Trial 5 state=COMPLETE value=0.03817449137568474
+2026-11-30 02:08:41,569 | INFO | trial=6 best_epoch=9 val_MAE=3.6543% val_RMSE=5.1258% direction_hit_rate=59.6% params={'embed_dim': 16, 'num_heads': 4, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.17311487691068891, 'learning_rate': 0.001547487271344567, 'batch_size': 64, 'weight_decay': 3.0455368715396793e-06}
+2026-11-30 02:08:41,725 | INFO | Trial 6 state=COMPLETE value=0.03654347360134125
+2026-11-30 02:08:49,326 | INFO | trial=7 best_epoch=28 val_MAE=3.7028% val_RMSE=5.1758% direction_hit_rate=61.6% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.14540104249155916, 'learning_rate': 0.00026943939964602933, 'batch_size': 64, 'weight_decay': 0.00038211294416912254}
+2026-11-30 02:08:49,476 | INFO | Trial 7 state=COMPLETE value=0.03702831268310547
+2026-11-30 02:09:03,244 | INFO | trial=8 best_epoch=9 val_MAE=3.5771% val_RMSE=4.9150% direction_hit_rate=68.5% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.15908888071378818, 'learning_rate': 0.002779293481635053, 'batch_size': 16, 'weight_decay': 7.991621920384356e-06}
+2026-11-30 02:09:03,421 | INFO | Trial 8 state=COMPLETE value=0.03577134758234024
+2026-11-30 02:09:12,476 | INFO | trial=9 best_epoch=22 val_MAE=3.7004% val_RMSE=5.1540% direction_hit_rate=59.6% params={'embed_dim': 64, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.3456951362331802, 'learning_rate': 0.0003852202286614705, 'batch_size': 32, 'weight_decay': 0.00015298506868937454}
+2026-11-30 02:09:12,639 | INFO | Trial 9 state=COMPLETE value=0.03700382262468338
+2026-11-30 02:09:23,425 | INFO | trial=10 best_epoch=6 val_MAE=3.5677% val_RMSE=5.0222% direction_hit_rate=64.5% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.2253380401385771, 'learning_rate': 0.0008296539518843458, 'batch_size': 16, 'weight_decay': 0.0006848404002505702}
+2026-11-30 02:09:23,584 | INFO | Trial 10 state=COMPLETE value=0.03567741811275482
+2026-11-30 02:09:30,816 | INFO | trial=11 best_epoch=2 val_MAE=3.5952% val_RMSE=4.9480% direction_hit_rate=64.3% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.2223194880400003, 'learning_rate': 0.0007540964761601596, 'batch_size': 16, 'weight_decay': 0.0006407455936233517}
+2026-11-30 02:09:30,967 | INFO | Trial 11 state=COMPLETE value=0.03595174103975296
+2026-11-30 02:09:41,525 | INFO | trial=12 best_epoch=6 val_MAE=3.6046% val_RMSE=5.0298% direction_hit_rate=62.1% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.22091401306370442, 'learning_rate': 0.0008351147194322373, 'batch_size': 16, 'weight_decay': 0.00011646320399254219}
+2026-11-30 02:09:41,684 | INFO | Trial 12 state=COMPLETE value=0.03604622930288315
+2026-11-30 02:09:56,994 | INFO | trial=13 best_epoch=10 val_MAE=3.5979% val_RMSE=4.9975% direction_hit_rate=62.0% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.27320972892021733, 'learning_rate': 0.0002158474787954308, 'batch_size': 16, 'weight_decay': 1.1189679093586805e-06}
+2026-11-30 02:09:57,174 | INFO | Trial 13 state=COMPLETE value=0.03597922623157501
+2026-11-30 02:10:08,251 | INFO | trial=14 best_epoch=6 val_MAE=3.5599% val_RMSE=4.9988% direction_hit_rate=64.4% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.17162073625242466, 'learning_rate': 0.002111943663941884, 'batch_size': 16, 'weight_decay': 0.0009728613904848122}
+2026-11-30 02:10:08,420 | INFO | Trial 14 state=COMPLETE value=0.035598624497652054
+2026-11-30 02:10:31,463 | INFO | trial=15 best_epoch=18 val_MAE=3.4438% val_RMSE=4.8602% direction_hit_rate=62.4% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.1983334359158494, 'learning_rate': 0.0017909223720777596, 'batch_size': 16, 'weight_decay': 0.0008087411777442792}
+2026-11-30 02:10:31,620 | INFO | Trial 15 state=COMPLETE value=0.0344381220638752
+2026-11-30 02:10:45,587 | INFO | trial=16 best_epoch=9 val_MAE=3.7101% val_RMSE=5.1795% direction_hit_rate=56.3% params={'embed_dim': 32, 'num_heads': 2, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.1238475947404126, 'learning_rate': 0.001930092481614518, 'batch_size': 16, 'weight_decay': 0.00020933644420822816}
+2026-11-30 02:10:45,733 | INFO | Trial 16 state=COMPLETE value=0.03710118681192398
+2026-11-30 02:10:51,898 | INFO | trial=17 best_epoch=7 val_MAE=3.6475% val_RMSE=5.0992% direction_hit_rate=61.0% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.17972195275281483, 'learning_rate': 0.0011796437116029287, 'batch_size': 32, 'weight_decay': 0.0009276118792569506}
+2026-11-30 02:10:52,062 | INFO | Trial 17 state=COMPLETE value=0.03647473081946373
+2026-11-30 02:11:01,455 | INFO | trial=18 best_epoch=4 val_MAE=3.5938% val_RMSE=5.0054% direction_hit_rate=65.4% params={'embed_dim': 64, 'num_heads': 4, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.30409033071467517, 'learning_rate': 0.0020621555351115328, 'batch_size': 16, 'weight_decay': 0.0003104980298530416}
+2026-11-30 02:11:01,617 | INFO | Trial 18 state=COMPLETE value=0.03593842685222626
+2026-11-30 02:11:18,606 | INFO | trial=19 best_epoch=12 val_MAE=3.5955% val_RMSE=5.0430% direction_hit_rate=61.8% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.21041447152293002, 'learning_rate': 0.0011138872311192438, 'batch_size': 16, 'weight_decay': 5.9326549523681477e-05}
+2026-11-30 02:11:18,776 | INFO | Trial 19 state=COMPLETE value=0.03595517575740814
+2026-11-30 02:11:21,323 | INFO | trial=20 best_epoch=2 val_MAE=3.5779% val_RMSE=4.9876% direction_hit_rate=62.4% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 64, 'num_layers': 1, 'dropout': 0.19427947683906438, 'learning_rate': 0.001787587940709292, 'batch_size': 32, 'weight_decay': 0.0004146854964700777}
+2026-11-30 02:11:21,475 | INFO | Trial 20 state=COMPLETE value=0.03577856719493866
+2026-11-30 02:11:35,038 | INFO | trial=21 best_epoch=8 val_MAE=3.7988% val_RMSE=5.2410% direction_hit_rate=52.2% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.24796153239058982, 'learning_rate': 0.000520864287122908, 'batch_size': 16, 'weight_decay': 0.0009413437066355896}
+2026-11-30 02:11:35,210 | INFO | Trial 21 state=COMPLETE value=0.03798787668347359
+2026-11-30 02:11:48,186 | INFO | trial=22 best_epoch=8 val_MAE=3.6411% val_RMSE=5.1137% direction_hit_rate=62.0% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.245881214372075, 'learning_rate': 0.0010074164061906628, 'batch_size': 16, 'weight_decay': 0.00048826291033649943}
+2026-11-30 02:11:48,355 | INFO | Trial 22 state=COMPLETE value=0.036411188542842865
+2026-11-30 02:12:01,636 | INFO | trial=23 best_epoch=8 val_MAE=3.5796% val_RMSE=5.0053% direction_hit_rate=64.8% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 128, 'num_layers': 2, 'dropout': 0.2929513677741986, 'learning_rate': 0.000602083241973478, 'batch_size': 16, 'weight_decay': 0.0009611195113345125}
+2026-11-30 02:12:01,824 | INFO | Trial 23 state=COMPLETE value=0.035795945674180984
+2026-11-30 02:12:14,877 | INFO | trial=24 best_epoch=8 val_MAE=3.6016% val_RMSE=5.0334% direction_hit_rate=63.4% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.1466407812928861, 'learning_rate': 0.0022606359643701853, 'batch_size': 16, 'weight_decay': 0.00022133114736989432}
+2026-11-30 02:12:15,047 | INFO | Trial 24 state=COMPLETE value=0.03601609542965889
+2026-11-30 02:12:24,049 | INFO | trial=25 best_epoch=4 val_MAE=3.5707% val_RMSE=4.9845% direction_hit_rate=66.8% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.1983623534725916, 'learning_rate': 0.00168158034468564, 'batch_size': 16, 'weight_decay': 0.00010291447311241965}
+2026-11-30 02:12:24,199 | INFO | Trial 25 state=COMPLETE value=0.035707201808691025
+2026-11-30 02:12:35,812 | INFO | trial=26 best_epoch=6 val_MAE=3.5576% val_RMSE=4.9536% direction_hit_rate=61.4% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.17754020087820754, 'learning_rate': 0.00295734182559323, 'batch_size': 16, 'weight_decay': 0.000564958194929812}
+2026-11-30 02:12:35,971 | INFO | Trial 26 state=COMPLETE value=0.035575974732637405
+2026-11-30 02:12:46,915 | INFO | trial=27 best_epoch=6 val_MAE=3.5973% val_RMSE=5.0818% direction_hit_rate=60.9% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.12204289687664548, 'learning_rate': 0.002921220256116881, 'batch_size': 16, 'weight_decay': 0.0003002741401328834}
+2026-11-30 02:12:47,087 | INFO | Trial 27 state=COMPLETE value=0.035972729325294495
+2026-11-30 02:12:54,916 | INFO | trial=28 best_epoch=10 val_MAE=3.5972% val_RMSE=4.9561% direction_hit_rate=64.7% params={'embed_dim': 64, 'num_heads': 2, 'ff_dim': 128, 'num_layers': 2, 'dropout': 0.1766479493153582, 'learning_rate': 0.002287213372605267, 'batch_size': 32, 'weight_decay': 0.0005215205359245291}
+2026-11-30 02:12:55,065 | INFO | Trial 28 state=COMPLETE value=0.035972174257040024
+2026-11-30 02:13:01,783 | INFO | trial=29 best_epoch=2 val_MAE=3.5560% val_RMSE=5.0342% direction_hit_rate=64.0% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.15365232652115193, 'learning_rate': 0.002510049243828871, 'batch_size': 16, 'weight_decay': 0.00019992198363489872}
+2026-11-30 02:13:01,956 | INFO | Trial 29 state=COMPLETE value=0.035559557378292084
+2026-11-30 02:13:01,961 | INFO | TPE progress: 30/30 completed trials.
+2026-11-30 02:13:01,963 | INFO | Best configuration saved to C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model\best_hyperparameters.json (validation MAE 3.4438%). The final 30% chronological test rows were not used for tuning.
+2026-11-30 11:35:39,844 | INFO | Event tuning device: NVIDIA GeForce RTX 3050 6GB Laptop GPU; VRAM 6.00 GiB.
+2026-11-30 11:35:41,480 | INFO | Fetching/backfilling prices for 50/51 instruments from 1995-11-03; cached data remain available if a provider request fails.
+2026-11-30 11:35:53,372 | INFO | Built 4,067 event-instrument samples from 155 input rows; date range 2008-01-21 to 2026-11-05; five-session return mean 0.442%, median 0.177%.
+2026-11-30 11:35:53,687 | INFO | Dataset saved: 4067 samples, train=3133/test=832 (70:30 by event date before a 5-session boundary purge), inner tuning train=2428/validation=705.
+2026-11-30 11:35:54,623 | INFO | Optuna TPE study nifty50_event_tpe_c488b235c9: completed=30/30, one inner chronological validation block, test period excluded; device=NVIDIA GeForce RTX 3050 6GB Laptop GPU.
+2026-11-30 11:35:54,625 | INFO | Best configuration saved to C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model\best_hyperparameters.json (validation MAE 3.4438%). The final 30% chronological test rows were not used for tuning.
+2026-11-30 12:47:12,620 | INFO | Event tuning device: NVIDIA GeForce RTX 3050 6GB Laptop GPU; VRAM 6.00 GiB.
+2026-11-30 12:47:16,297 | INFO | epoch=1 train_total=0.50826 huber=0.16574 direction_bce=0.68504 val_MAE=17.544% val_hit=65.6% date_weighted_hit=65.6%
+2026-11-30 12:47:16,315 | INFO | Synthetic CUDA smoke passed on NVIDIA GeForce RTX 3050 6GB Laptop GPU: validation MAE=17.5442%.
+2026-11-30 12:47:39,050 | INFO | Event tuning device: NVIDIA GeForce RTX 3050 6GB Laptop GPU; VRAM 6.00 GiB.
+2026-11-30 12:47:41,428 | INFO | Fetching/backfilling prices for 50/51 instruments from 1995-11-03; cached data remain available if a provider request fails.
+2026-11-30 12:48:00,038 | INFO | Built 4,067 event-instrument samples from 155 input rows; date range 2008-01-21 to 2026-11-05; five-session return mean 0.442%, median 0.177%.
+2026-11-30 12:48:00,289 | INFO | Dataset saved: 4067 samples, train=3133/test=832 (70:30 by event date before a 5-session boundary purge), inner tuning train=2428/validation=705.
+2026-11-30 12:48:01,272 | INFO | Optuna TPE study nifty50_event_direction_tpe_326ed98fc8: completed=0/30, one inner chronological validation block, test period excluded; device=NVIDIA GeForce RTX 3050 6GB Laptop GPU.
+2026-11-30 12:48:15,610 | INFO | trial=0 best_epoch=4 date_weighted_hit=61.1% row_hit=61.1% val_MAE=3.7372% params={'embed_dim': 32, 'num_heads': 1, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.05617534828874074, 'learning_rate': 0.0027652378632447693, 'batch_size': 16, 'weight_decay': 3.549878832196506e-06, 'direction_loss_weight': 0.3}
+2026-11-30 12:48:15,772 | INFO | Trial 0 state=COMPLETE value=0.6111764705882353
+2026-11-30 12:48:17,685 | INFO | trial=1 best_epoch=2 date_weighted_hit=53.0% row_hit=52.9% val_MAE=5.5287% params={'embed_dim': 16, 'num_heads': 4, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.2322634555704315, 'learning_rate': 0.0003173817328542999, 'batch_size': 64, 'weight_decay': 0.0002661901888489054, 'direction_loss_weight': 0.6}
+2026-11-30 12:48:17,877 | INFO | Trial 1 state=COMPLETE value=0.5296918767507003
+2026-11-30 12:48:27,393 | INFO | trial=2 best_epoch=6 date_weighted_hit=58.1% row_hit=58.2% val_MAE=3.7562% params={'embed_dim': 32, 'num_heads': 1, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.34087538832936753, 'learning_rate': 0.0016317624457583134, 'batch_size': 16, 'weight_decay': 0.0005829384542994739, 'direction_loss_weight': 1.0}
+2026-11-30 12:48:27,558 | INFO | Trial 2 state=COMPLETE value=0.5812605042016806
+2026-11-30 12:48:41,307 | INFO | trial=3 best_epoch=19 date_weighted_hit=62.7% row_hit=62.7% val_MAE=3.6411% params={'embed_dim': 64, 'num_heads': 4, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.2816734307889972, 'learning_rate': 0.0003425608848498746, 'batch_size': 32, 'weight_decay': 0.00015382308040278996, 'direction_loss_weight': 0.15}
+2026-11-30 12:48:41,481 | INFO | Trial 3 state=COMPLETE value=0.6266106442577033
+2026-11-30 12:48:46,695 | INFO | trial=4 best_epoch=18 date_weighted_hit=63.8% row_hit=63.8% val_MAE=3.7697% params={'embed_dim': 16, 'num_heads': 4, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.08587827378149052, 'learning_rate': 0.001379974163704003, 'batch_size': 64, 'weight_decay': 3.0296104428212496e-05, 'direction_loss_weight': 0.15}
+2026-11-30 12:48:46,865 | INFO | Trial 4 state=COMPLETE value=0.6379551820728292
+2026-11-30 12:49:02,670 | INFO | trial=5 best_epoch=14 date_weighted_hit=57.8% row_hit=57.9% val_MAE=3.8076% params={'embed_dim': 32, 'num_heads': 2, 'ff_dim': 64, 'num_layers': 1, 'dropout': 0.13692543587413042, 'learning_rate': 0.0003094859532878695, 'batch_size': 16, 'weight_decay': 0.00041151130495610907, 'direction_loss_weight': 0.6}
+2026-11-30 12:49:02,850 | INFO | Trial 5 state=COMPLETE value=0.5778711484593837
+2026-11-30 12:49:07,792 | INFO | trial=6 best_epoch=12 date_weighted_hit=57.0% row_hit=57.0% val_MAE=3.8783% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.17522330094463368, 'learning_rate': 0.0003649631783860975, 'batch_size': 64, 'weight_decay': 9.324140221663498e-06, 'direction_loss_weight': 1.0}
+2026-11-30 12:49:07,931 | INFO | Trial 6 state=COMPLETE value=0.5696358543417367
+2026-11-30 12:49:14,450 | INFO | trial=7 best_epoch=30 date_weighted_hit=58.5% row_hit=58.6% val_MAE=3.7149% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.3224797657899961, 'learning_rate': 0.0003826279062314114, 'batch_size': 64, 'weight_decay': 5.32311458092889e-06, 'direction_loss_weight': 0.3}
+2026-11-30 12:49:14,599 | INFO | Trial 7 state=COMPLETE value=0.5852100840336135
+2026-11-30 12:49:22,669 | INFO | trial=8 best_epoch=26 date_weighted_hit=62.0% row_hit=62.0% val_MAE=3.5940% params={'embed_dim': 64, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.2532693085526847, 'learning_rate': 0.0002091889770866077, 'batch_size': 64, 'weight_decay': 3.3350264835699586e-06, 'direction_loss_weight': 0.6}
+2026-11-30 12:49:22,821 | INFO | Trial 8 state=COMPLETE value=0.619859943977591
+2026-11-30 12:49:42,268 | INFO | trial=9 best_epoch=19 date_weighted_hit=64.7% row_hit=64.7% val_MAE=3.8647% params={'embed_dim': 64, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.07793083034176976, 'learning_rate': 0.0022711070533754586, 'batch_size': 16, 'weight_decay': 1.115908855034341e-05, 'direction_loss_weight': 0.3}
+2026-11-30 12:49:42,434 | INFO | Trial 9 state=COMPLETE value=0.6465826330532212
+2026-11-30 12:49:49,068 | INFO | trial=10 best_epoch=7 date_weighted_hit=59.1% row_hit=59.1% val_MAE=3.7256% params={'embed_dim': 64, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.180835804736312, 'learning_rate': 0.0008271701759125572, 'batch_size': 32, 'weight_decay': 1.1370064798572666e-06, 'direction_loss_weight': 0.3}
+2026-11-30 12:49:49,214 | INFO | Trial 10 state=COMPLETE value=0.5906722689075631
+2026-11-30 12:50:03,805 | INFO | trial=11 best_epoch=13 date_weighted_hit=66.7% row_hit=66.7% val_MAE=3.5454% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.06103131838526469, 'learning_rate': 0.0014316454063479872, 'batch_size': 16, 'weight_decay': 3.6648281567529104e-05, 'direction_loss_weight': 0.15}
+2026-11-30 12:50:03,956 | INFO | Trial 11 state=COMPLETE value=0.6666946778711484
+2026-11-30 12:50:10,659 | INFO | trial=12 best_epoch=3 date_weighted_hit=62.6% row_hit=62.7% val_MAE=3.8437% params={'embed_dim': 64, 'num_heads': 1, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.0950038073589048, 'learning_rate': 0.0025215961938206332, 'batch_size': 16, 'weight_decay': 2.647573637067343e-05, 'direction_loss_weight': 0.15}
+2026-11-30 12:50:10,809 | INFO | Trial 12 state=COMPLETE value=0.6260784313725489
+2026-11-30 12:50:34,655 | INFO | trial=13 best_epoch=27 date_weighted_hit=68.0% row_hit=68.1% val_MAE=3.7481% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.050801963981785776, 'learning_rate': 0.00106961608228475, 'batch_size': 16, 'weight_decay': 5.4606061058294995e-05, 'direction_loss_weight': 0.15}
+2026-11-30 12:50:34,791 | INFO | Trial 13 state=COMPLETE value=0.6802240896358543
+2026-11-30 12:50:48,595 | INFO | trial=14 best_epoch=12 date_weighted_hit=61.8% row_hit=61.8% val_MAE=3.5493% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.1193790891676478, 'learning_rate': 0.0008427142257162012, 'batch_size': 16, 'weight_decay': 7.737864789719572e-05, 'direction_loss_weight': 0.15}
+2026-11-30 12:50:48,784 | INFO | Trial 14 state=COMPLETE value=0.6176470588235293
+2026-11-30 12:51:05,576 | INFO | trial=15 best_epoch=16 date_weighted_hit=61.1% row_hit=61.1% val_MAE=3.6925% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.05241244111508878, 'learning_rate': 0.0008467093388527942, 'batch_size': 16, 'weight_decay': 6.726356302293579e-05, 'direction_loss_weight': 0.15}
+2026-11-30 12:51:05,760 | INFO | Trial 15 state=COMPLETE value=0.6105042016806722
+2026-11-30 12:51:15,002 | INFO | trial=16 best_epoch=6 date_weighted_hit=60.3% row_hit=60.3% val_MAE=3.7155% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.1364386270119309, 'learning_rate': 0.0012313332922398647, 'batch_size': 16, 'weight_decay': 3.069157904698579e-05, 'direction_loss_weight': 0.15}
+2026-11-30 12:51:15,150 | INFO | Trial 16 state=COMPLETE value=0.6025770308123249
+2026-11-30 12:51:21,057 | INFO | trial=17 best_epoch=9 date_weighted_hit=59.6% row_hit=59.7% val_MAE=3.7779% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.10902533361052602, 'learning_rate': 0.0005599633164215844, 'batch_size': 32, 'weight_decay': 0.000972253602745372, 'direction_loss_weight': 0.15}
+2026-11-30 12:51:21,183 | INFO | Trial 17 state=COMPLETE value=0.5963025210084034
+2026-11-30 12:51:41,485 | INFO | trial=18 best_epoch=20 date_weighted_hit=61.4% row_hit=61.4% val_MAE=3.3952% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.051815876626432854, 'learning_rate': 0.0018771605236005092, 'batch_size': 16, 'weight_decay': 0.00010903024866006567, 'direction_loss_weight': 0.15}
+2026-11-30 12:51:41,662 | INFO | Trial 18 state=COMPLETE value=0.6135854341736696
+2026-11-30 12:51:52,596 | INFO | trial=19 best_epoch=8 date_weighted_hit=68.0% row_hit=68.1% val_MAE=3.5757% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.17306612677679292, 'learning_rate': 0.0011006056164821892, 'batch_size': 16, 'weight_decay': 1.7966448913155676e-05, 'direction_loss_weight': 1.0}
+2026-11-30 12:51:52,748 | INFO | Trial 19 state=COMPLETE value=0.6803641456582634
+2026-11-30 12:51:58,603 | INFO | trial=20 best_epoch=5 date_weighted_hit=61.8% row_hit=61.8% val_MAE=3.6431% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 128, 'num_layers': 2, 'dropout': 0.17125062627084875, 'learning_rate': 0.0010260962080445174, 'batch_size': 32, 'weight_decay': 1.52821195281212e-05, 'direction_loss_weight': 1.0}
+2026-11-30 12:51:58,742 | INFO | Trial 20 state=COMPLETE value=0.6177310924369748
+2026-11-30 12:52:11,745 | INFO | trial=21 best_epoch=10 date_weighted_hit=62.6% row_hit=62.6% val_MAE=3.6682% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.20738520900312837, 'learning_rate': 0.001199668348881811, 'batch_size': 16, 'weight_decay': 5.737294152052549e-05, 'direction_loss_weight': 1.0}
+2026-11-30 12:52:11,891 | INFO | Trial 21 state=COMPLETE value=0.625686274509804
+2026-11-30 12:52:24,100 | INFO | trial=22 best_epoch=9 date_weighted_hit=64.6% row_hit=64.7% val_MAE=3.6017% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.14323053112366366, 'learning_rate': 0.0006232068335969299, 'batch_size': 16, 'weight_decay': 2.081708087837205e-05, 'direction_loss_weight': 1.0}
+2026-11-30 12:52:24,245 | INFO | Trial 22 state=COMPLETE value=0.6464425770308123
+2026-11-30 12:52:33,915 | INFO | trial=23 best_epoch=6 date_weighted_hit=66.5% row_hit=66.5% val_MAE=3.8183% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.07982525108950025, 'learning_rate': 0.0016579214658713536, 'batch_size': 16, 'weight_decay': 4.204194859434639e-05, 'direction_loss_weight': 1.0}
+2026-11-30 12:52:34,082 | INFO | Trial 23 state=COMPLETE value=0.6649579831932771
+2026-11-30 12:52:43,167 | INFO | trial=24 best_epoch=5 date_weighted_hit=55.8% row_hit=55.7% val_MAE=3.8824% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.27631332635721584, 'learning_rate': 0.0006107688306192251, 'batch_size': 16, 'weight_decay': 0.0001829702165336378, 'direction_loss_weight': 0.15}
+2026-11-30 12:52:43,339 | INFO | Trial 24 state=COMPLETE value=0.5576190476190477
+2026-11-30 12:53:08,412 | INFO | trial=25 best_epoch=24 date_weighted_hit=64.1% row_hit=64.1% val_MAE=3.7842% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.20517459441821023, 'learning_rate': 0.001977999005756537, 'batch_size': 16, 'weight_decay': 7.283259380629376e-06, 'direction_loss_weight': 0.15}
+2026-11-30 12:53:08,561 | INFO | Trial 25 state=COMPLETE value=0.6408403361344537
+2026-11-30 12:53:24,261 | INFO | trial=26 best_epoch=13 date_weighted_hit=64.5% row_hit=64.5% val_MAE=3.6501% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.11809543212932255, 'learning_rate': 0.001031192635482724, 'batch_size': 16, 'weight_decay': 1.66796644353011e-05, 'direction_loss_weight': 1.0}
+2026-11-30 12:53:24,400 | INFO | Trial 26 state=COMPLETE value=0.6448739495798319
+2026-11-30 12:53:34,824 | INFO | trial=27 best_epoch=7 date_weighted_hit=68.6% row_hit=68.7% val_MAE=3.6339% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.16017014708244845, 'learning_rate': 0.0014656156002049528, 'batch_size': 16, 'weight_decay': 4.137805367142157e-05, 'direction_loss_weight': 0.6}
+2026-11-30 12:53:34,976 | INFO | Trial 27 state=COMPLETE value=0.6860504201680672
+2026-11-30 12:53:45,578 | INFO | trial=28 best_epoch=7 date_weighted_hit=57.5% row_hit=57.4% val_MAE=3.7684% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 64, 'num_layers': 1, 'dropout': 0.20428420237330328, 'learning_rate': 0.0007150302218550956, 'batch_size': 16, 'weight_decay': 0.00010903926854111033, 'direction_loss_weight': 0.6}
+2026-11-30 12:53:45,723 | INFO | Trial 28 state=COMPLETE value=0.5747619047619048
+2026-11-30 12:53:51,892 | INFO | trial=29 best_epoch=9 date_weighted_hit=62.9% row_hit=63.0% val_MAE=3.7413% params={'embed_dim': 32, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.1497977641360133, 'learning_rate': 0.0010339232850747001, 'batch_size': 32, 'weight_decay': 4.8789725985653065e-06, 'direction_loss_weight': 0.6}
+2026-11-30 12:53:52,032 | INFO | Trial 29 state=COMPLETE value=0.6292997198879553
+2026-11-30 12:53:52,035 | INFO | TPE progress: 30/30 completed trials.
+2026-11-30 12:53:52,036 | INFO | Direction-focused configuration saved to C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model\best_hyperparameters.json (event-date-weighted validation hit 68.61%). The final 30% chronological test rows were not used for tuning.
+2026-11-30 15:47:48,124 | INFO | Event tuning device: NVIDIA GeForce RTX 3050 6GB Laptop GPU; VRAM 6.00 GiB.
+2026-11-30 15:47:53,270 | INFO | epoch=1 total=0.66011 market_huber=0.00000 excess_huber=0.14384 class_ce=1.03253 val_raw_MAE=15.322% val_balanced_acc=33.2% val_macro_F1=26.5% neutral_band=0.84%
+2026-11-30 15:47:53,296 | INFO | Synthetic CUDA smoke passed on NVIDIA GeForce RTX 3050 6GB Laptop GPU: validation MAE=15.3224%.
+2026-11-30 15:48:17,207 | INFO | Event tuning device: NVIDIA GeForce RTX 3050 6GB Laptop GPU; VRAM 6.00 GiB.
+2026-11-30 15:48:18,972 | INFO | Fetching/backfilling prices for 50/51 instruments from 1995-11-03; cached data remain available if a provider request fails.
+2026-11-30 15:48:19,527 | WARNING | No price rows returned for ADANIENT.NS (attempt 1/3).
+2026-11-30 15:49:21,431 | WARNING | No price rows returned for APOLLOHOSP.NS (attempt 1/3).
+2026-11-30 15:49:46,283 | INFO | Event tuning device: NVIDIA GeForce RTX 3050 6GB Laptop GPU; VRAM 6.00 GiB.
+2026-11-30 15:49:49,445 | INFO | Built 4,083 event-instrument samples from 155 input rows; date range 2008-01-21 to 2026-11-05; five-session return mean 0.450%, median 0.195%.
+2026-11-30 15:49:49,741 | INFO | Dataset saved: 4083 samples, train=3133/test=848 (70:30 by event date before a 5-session boundary purge), inner tuning train=2428/validation=705.
+2026-11-30 15:49:50,781 | INFO | Optuna TPE study nifty50_event_direction_tpe_f599638b63: completed=0/1, one inner chronological validation block, test period excluded; device=NVIDIA GeForce RTX 3050 6GB Laptop GPU.
+2026-11-30 15:50:21,844 | INFO | trial=0 best_epoch=10 balanced_accuracy=37.9% macro_F1=37.5% val_raw_MAE=3.6561% neutral_band=1.00% params={'embed_dim': 32, 'num_heads': 1, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.05617534828874074, 'learning_rate': 0.0027652378632447693, 'batch_size': 16, 'weight_decay': 3.549878832196506e-06, 'classification_loss_weight': 0.5}
+2026-11-30 15:50:22,053 | INFO | Trial 0 state=COMPLETE value=0.37894111958098664
+2026-11-30 15:50:22,055 | INFO | TPE progress: 1/1 completed trials.
+2026-11-30 15:50:36,336 | INFO | Completed expanding validation block 1/3 (2018-02-01 to 2020-02-01).
+2026-11-30 15:50:53,861 | INFO | Completed expanding validation block 2/3 (2020-02-24 to 2022-05-04).
+2026-11-30 15:51:11,389 | INFO | Completed expanding validation block 3/3 (2022-06-15 to 2024-08-01).
+2026-11-30 15:51:27,055 | INFO | Walk-forward selected TPE trial 0: mean balanced accuracy 36.0% across 3 blocks. Baseline comparison saved beside it.
+2026-11-30 15:51:27,067 | INFO | Market-relative configuration saved to C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model\best_hyperparameters.json (walk-forward balanced accuracy 36.03%). The chronological test rows were excluded from fitting; prior v2 results used the same period, so treat v3 test scores as exploratory rather than a fresh blind estimate.
+2026-11-30 15:52:20,353 | INFO | Event tuning device: NVIDIA GeForce RTX 3050 6GB Laptop GPU; VRAM 6.00 GiB.
+2026-11-30 15:52:23,722 | INFO | Built 4,083 event-instrument samples from 155 input rows; date range 2008-01-21 to 2026-11-05; five-session return mean 0.450%, median 0.195%.
+2026-11-30 15:52:24,049 | INFO | Dataset saved: 4083 samples, train=3133/test=848 (70:30 by event date before a 5-session boundary purge), inner tuning train=2428/validation=705.
+2026-11-30 15:52:24,758 | INFO | Optuna TPE study nifty50_event_direction_tpe_9016f84bca: completed=0/30, one inner chronological validation block, test period excluded; device=NVIDIA GeForce RTX 3050 6GB Laptop GPU.
+2026-11-30 15:52:54,111 | INFO | trial=0 best_epoch=9 balanced_accuracy=35.2% macro_F1=21.3% val_raw_MAE=3.2807% neutral_band=1.00% params={'embed_dim': 32, 'num_heads': 1, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.10617534828874074, 'learning_rate': 0.0009330606024425672, 'batch_size': 16, 'weight_decay': 2.8465263577610947e-06, 'classification_loss_weight': 0.5}
+2026-11-30 15:52:54,301 | INFO | Trial 0 state=COMPLETE value=0.35232112484479794
+2026-11-30 15:52:57,471 | INFO | trial=1 best_epoch=2 balanced_accuracy=31.7% macro_F1=29.9% val_raw_MAE=18.5454% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 4, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.28226345557043153, 'learning_rate': 0.00014808945119975197, 'batch_size': 64, 'weight_decay': 0.00010057690178153979, 'classification_loss_weight': 0.8}
+2026-11-30 15:52:57,660 | INFO | Trial 1 state=COMPLETE value=0.3166134557417472
+2026-11-30 15:53:07,465 | INFO | trial=2 best_epoch=2 balanced_accuracy=34.0% macro_F1=27.4% val_raw_MAE=5.9235% neutral_band=1.00% params={'embed_dim': 32, 'num_heads': 1, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.39087538832936763, 'learning_rate': 0.0005958443469672521, 'batch_size': 16, 'weight_decay': 0.00019212959255386378, 'classification_loss_weight': 1.2}
+2026-11-30 15:53:07,610 | INFO | Trial 2 state=COMPLETE value=0.33997171375590923
+2026-11-30 15:53:13,161 | INFO | trial=3 best_epoch=2 balanced_accuracy=35.6% macro_F1=24.5% val_raw_MAE=6.6011% neutral_band=1.00% params={'embed_dim': 64, 'num_heads': 4, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.33167343078899725, 'learning_rate': 0.00015802131864103882, 'batch_size': 32, 'weight_decay': 6.394979414183317e-05, 'classification_loss_weight': 0.2}
+2026-11-30 15:53:13,322 | INFO | Trial 3 state=COMPLETE value=0.3560422632161973
+2026-11-30 15:53:15,354 | INFO | trial=4 best_epoch=1 balanced_accuracy=34.9% macro_F1=34.8% val_raw_MAE=17.2152% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 4, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.13587827378149053, 'learning_rate': 0.0005167075260023275, 'batch_size': 64, 'weight_decay': 1.671827894765161e-05, 'classification_loss_weight': 0.2}
+2026-11-30 15:53:15,500 | INFO | Trial 4 state=COMPLETE value=0.3493153121893071
+2026-11-30 15:53:46,188 | INFO | trial=5 best_epoch=16 balanced_accuracy=36.8% macro_F1=34.0% val_raw_MAE=5.3225% neutral_band=1.00% params={'embed_dim': 32, 'num_heads': 2, 'ff_dim': 64, 'num_layers': 1, 'dropout': 0.1869254358741304, 'learning_rate': 0.00014495102383254693, 'batch_size': 16, 'weight_decay': 0.00014411644831969483, 'classification_loss_weight': 0.8}
+2026-11-30 15:53:46,381 | INFO | Trial 5 state=COMPLETE value=0.36834002404016575
+2026-11-30 15:53:51,242 | INFO | trial=6 best_epoch=6 balanced_accuracy=34.1% macro_F1=18.8% val_raw_MAE=5.7833% neutral_band=1.00% params={'embed_dim': 32, 'num_heads': 4, 'ff_dim': 64, 'num_layers': 2, 'dropout': 0.22522330094463372, 'learning_rate': 0.00016676611460145484, 'batch_size': 64, 'weight_decay': 6.318483453139463e-06, 'classification_loss_weight': 1.2}
+2026-11-30 15:53:51,436 | INFO | Trial 6 state=COMPLETE value=0.34074589783253056
+2026-11-30 15:53:53,774 | INFO | trial=7 best_epoch=1 balanced_accuracy=37.2% macro_F1=31.8% val_raw_MAE=27.9626% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.3724797657899962, 'learning_rate': 0.0001736048646979631, 'batch_size': 64, 'weight_decay': 3.977409052780246e-06, 'classification_loss_weight': 0.5}
+2026-11-30 15:53:53,948 | INFO | Trial 7 state=COMPLETE value=0.37174141352562473
+2026-11-30 15:53:57,491 | INFO | trial=8 best_epoch=2 balanced_accuracy=33.1% macro_F1=32.9% val_raw_MAE=11.5996% neutral_band=1.00% params={'embed_dim': 64, 'num_heads': 4, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.30326930855268475, 'learning_rate': 0.0001038933688457896, 'batch_size': 64, 'weight_decay': 2.703502573968789e-06, 'classification_loss_weight': 0.8}
+2026-11-30 15:53:57,655 | INFO | Trial 8 state=COMPLETE value=0.3309962721337352
+2026-11-30 15:54:19,283 | INFO | trial=9 best_epoch=11 balanced_accuracy=35.4% macro_F1=34.1% val_raw_MAE=3.6052% neutral_band=1.00% params={'embed_dim': 64, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.12793083034176977, 'learning_rate': 0.0007892521215168547, 'batch_size': 16, 'weight_decay': 7.32882682300989e-06, 'classification_loss_weight': 0.5}
+2026-11-30 15:54:19,423 | INFO | Trial 9 state=COMPLETE value=0.3537309304935527
+2026-11-30 15:54:24,420 | INFO | trial=10 best_epoch=1 balanced_accuracy=33.8% macro_F1=26.3% val_raw_MAE=13.3680% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.3929386670223925, 'learning_rate': 0.0002885135707189186, 'batch_size': 32, 'weight_decay': 1.1014436794170846e-06, 'classification_loss_weight': 0.5}
+2026-11-30 15:54:24,588 | INFO | Trial 10 state=COMPLETE value=0.337615459814574
+2026-11-30 15:54:32,179 | INFO | trial=11 best_epoch=1 balanced_accuracy=34.0% macro_F1=19.4% val_raw_MAE=9.8568% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 64, 'num_layers': 1, 'dropout': 0.20734620998901812, 'learning_rate': 0.00026842224907760396, 'batch_size': 16, 'weight_decay': 3.192045481650783e-05, 'classification_loss_weight': 0.8}
+2026-11-30 15:54:32,347 | INFO | Trial 11 state=COMPLETE value=0.33960848922972914
+2026-11-30 15:54:35,155 | INFO | trial=12 best_epoch=2 balanced_accuracy=34.3% macro_F1=20.6% val_raw_MAE=8.3326% neutral_band=1.00% params={'embed_dim': 32, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.18214022954773879, 'learning_rate': 0.00023850324120812454, 'batch_size': 64, 'weight_decay': 0.00025683413948720364, 'classification_loss_weight': 0.5}
+2026-11-30 15:54:35,319 | INFO | Trial 12 state=COMPLETE value=0.34342231880908475
+2026-11-30 15:54:50,943 | INFO | trial=13 best_epoch=7 balanced_accuracy=33.0% macro_F1=24.9% val_raw_MAE=5.6141% neutral_band=1.00% params={'embed_dim': 32, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.2429506833968036, 'learning_rate': 0.00010605948032460279, 'batch_size': 16, 'weight_decay': 2.3261696919463443e-05, 'classification_loss_weight': 0.8}
+2026-11-30 15:54:51,106 | INFO | Trial 13 state=COMPLETE value=0.32986514429553543
+2026-11-30 15:54:57,764 | INFO | trial=14 best_epoch=2 balanced_accuracy=35.9% macro_F1=26.7% val_raw_MAE=17.7709% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 64, 'num_layers': 1, 'dropout': 0.33420070538307795, 'learning_rate': 0.00019470871127405388, 'batch_size': 32, 'weight_decay': 5.976972686924521e-05, 'classification_loss_weight': 0.8}
+2026-11-30 15:54:57,927 | INFO | Trial 14 state=COMPLETE value=0.35868359413219664
+2026-11-30 15:55:01,637 | INFO | trial=15 best_epoch=2 balanced_accuracy=32.1% macro_F1=17.3% val_raw_MAE=10.2932% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.18207348272945872, 'learning_rate': 0.0003706915167084602, 'batch_size': 64, 'weight_decay': 1.092499122729723e-06, 'classification_loss_weight': 0.5}
+2026-11-30 15:55:01,802 | INFO | Trial 15 state=COMPLETE value=0.3214186232239301
+2026-11-30 15:55:30,347 | INFO | trial=16 best_epoch=13 balanced_accuracy=36.2% macro_F1=32.3% val_raw_MAE=4.1126% neutral_band=1.00% params={'embed_dim': 32, 'num_heads': 1, 'ff_dim': 64, 'num_layers': 1, 'dropout': 0.26443019570046095, 'learning_rate': 0.00012960927517522311, 'batch_size': 16, 'weight_decay': 9.650812772858488e-06, 'classification_loss_weight': 1.2}
+2026-11-30 15:55:30,539 | INFO | Trial 16 state=COMPLETE value=0.36184902827228277
+2026-11-30 15:55:33,990 | INFO | trial=17 best_epoch=3 balanced_accuracy=34.7% macro_F1=30.0% val_raw_MAE=7.4848% neutral_band=1.00% params={'embed_dim': 32, 'num_heads': 1, 'ff_dim': 64, 'num_layers': 1, 'dropout': 0.35445172428305793, 'learning_rate': 0.00021108267986760522, 'batch_size': 64, 'weight_decay': 2.5413626192841427e-06, 'classification_loss_weight': 0.2}
+2026-11-30 15:55:34,123 | INFO | Trial 17 state=COMPLETE value=0.3470888813236824
+2026-11-30 15:55:43,724 | INFO | trial=18 best_epoch=2 balanced_accuracy=37.8% macro_F1=37.4% val_raw_MAE=5.8874% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.16541050048046782, 'learning_rate': 0.0003889717687180659, 'batch_size': 16, 'weight_decay': 0.00013368320654746687, 'classification_loss_weight': 0.8}
+2026-11-30 15:55:43,909 | INFO | Trial 18 state=COMPLETE value=0.3781002441198538
+2026-11-30 15:55:50,291 | INFO | trial=19 best_epoch=4 balanced_accuracy=36.1% macro_F1=29.0% val_raw_MAE=4.3410% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.14439130936558467, 'learning_rate': 0.0003859727787921654, 'batch_size': 32, 'weight_decay': 4.166293514871967e-05, 'classification_loss_weight': 0.5}
+2026-11-30 15:55:50,427 | INFO | Trial 19 state=COMPLETE value=0.36064217548999017
+2026-11-30 15:55:54,524 | INFO | trial=20 best_epoch=4 balanced_accuracy=34.8% macro_F1=24.0% val_raw_MAE=7.4012% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 2, 'dropout': 0.298843799971821, 'learning_rate': 0.00036916835061364176, 'batch_size': 64, 'weight_decay': 1.1983289511621016e-05, 'classification_loss_weight': 0.8}
+2026-11-30 15:55:54,681 | INFO | Trial 20 state=COMPLETE value=0.34848449388941183
+2026-11-30 15:56:13,623 | INFO | trial=21 best_epoch=8 balanced_accuracy=34.3% macro_F1=29.8% val_raw_MAE=9.0198% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.17255909093204141, 'learning_rate': 0.00012008823276601122, 'batch_size': 16, 'weight_decay': 0.00013098966972465185, 'classification_loss_weight': 0.8}
+2026-11-30 15:56:13,789 | INFO | Trial 21 state=COMPLETE value=0.34269839820614023
+2026-11-30 15:56:33,490 | INFO | trial=22 best_epoch=9 balanced_accuracy=37.5% macro_F1=34.0% val_raw_MAE=4.3840% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.20766678087797785, 'learning_rate': 0.0001775962577226193, 'batch_size': 16, 'weight_decay': 0.0002957016263041063, 'classification_loss_weight': 0.8}
+2026-11-30 15:56:33,667 | INFO | Trial 22 state=COMPLETE value=0.3749336963430021
+2026-11-30 15:56:59,791 | INFO | trial=23 best_epoch=14 balanced_accuracy=32.1% macro_F1=22.4% val_raw_MAE=4.2568% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.24220785056992492, 'learning_rate': 0.000310937743699739, 'batch_size': 16, 'weight_decay': 0.00023520259720469824, 'classification_loss_weight': 0.8}
+2026-11-30 15:56:59,991 | INFO | Trial 23 state=COMPLETE value=0.32093964239259504
+2026-11-30 15:57:08,640 | INFO | trial=24 best_epoch=1 balanced_accuracy=34.2% macro_F1=27.1% val_raw_MAE=8.9629% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.15643944673847304, 'learning_rate': 0.00018744063372776152, 'batch_size': 16, 'weight_decay': 8.529203575393059e-05, 'classification_loss_weight': 0.8}
+2026-11-30 15:57:08,798 | INFO | Trial 24 state=COMPLETE value=0.34175547034719306
+2026-11-30 15:57:25,380 | INFO | trial=25 best_epoch=8 balanced_accuracy=35.8% macro_F1=29.9% val_raw_MAE=4.5880% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 2, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.21183375985670339, 'learning_rate': 0.00047079806963585364, 'batch_size': 16, 'weight_decay': 0.0002630031852040907, 'classification_loss_weight': 0.5}
+2026-11-30 15:57:25,522 | INFO | Trial 25 state=COMPLETE value=0.3576688055132444
+2026-11-30 15:57:35,273 | INFO | trial=26 best_epoch=2 balanced_accuracy=36.3% macro_F1=33.6% val_raw_MAE=6.5918% neutral_band=1.00% params={'embed_dim': 16, 'num_heads': 1, 'ff_dim': 32, 'num_layers': 1, 'dropout': 0.12057327244854796, 'learning_rate': 0.0002213176101167859, 'batch_size': 16, 'weight_decay': 4.27416130751648e-06, 'classification_loss_weight': 0.2}
+2026-11-30 15:57:35,446 | INFO | Trial 26 state=COMPLETE value=0.3627195601787116
+2026-11-30 15:57:52,977 | INFO | trial=27 best_epoch=8 balanced_accuracy=37.9% macro_F1=31.2% val_raw_MAE=4.2220% neutral_band=1.00% params={'embed_dim': 64, 'num_heads': 2, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.3640047811346125, 'learning_rate': 0.0007574520519293559, 'batch_size': 16, 'weight_decay': 0.0001520318173027696, 'classification_loss_weight': 1.2}
+2026-11-30 15:57:53,142 | INFO | Trial 27 state=COMPLETE value=0.3790439820463356
+2026-11-30 15:58:11,025 | INFO | trial=28 best_epoch=8 balanced_accuracy=37.3% macro_F1=35.0% val_raw_MAE=4.0036% neutral_band=1.00% params={'embed_dim': 64, 'num_heads': 2, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.15808281979348587, 'learning_rate': 0.0007054953106065926, 'batch_size': 16, 'weight_decay': 0.00014810066144038282, 'classification_loss_weight': 1.2}
+2026-11-30 15:58:11,183 | INFO | Trial 28 state=COMPLETE value=0.3726979007502651
+2026-11-30 15:58:21,402 | INFO | trial=29 best_epoch=3 balanced_accuracy=37.2% macro_F1=37.1% val_raw_MAE=4.2916% neutral_band=1.00% params={'embed_dim': 64, 'num_heads': 2, 'ff_dim': 128, 'num_layers': 1, 'dropout': 0.10698778622886235, 'learning_rate': 0.0008731670142700236, 'batch_size': 16, 'weight_decay': 8.838463809014737e-05, 'classification_loss_weight': 1.2}
+2026-11-30 15:58:21,548 | INFO | Trial 29 state=COMPLETE value=0.3715815069789183
+2026-11-30 15:58:21,552 | INFO | TPE progress: 30/30 completed trials.
+2026-11-30 15:58:35,609 | INFO | Completed expanding validation block 1/3 (2018-02-01 to 2020-02-01).
+2026-11-30 15:59:00,466 | INFO | Completed expanding validation block 2/3 (2020-02-24 to 2022-05-04).
+2026-11-30 15:59:36,713 | INFO | Completed expanding validation block 3/3 (2022-06-15 to 2024-08-01).
+2026-11-30 15:59:53,321 | INFO | Walk-forward selected TPE trial 27: mean balanced accuracy 36.8% across 3 blocks. Baseline comparison saved beside it.
+2026-11-30 15:59:53,343 | INFO | Market-relative configuration saved to C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model\best_hyperparameters.json (walk-forward balanced accuracy 36.75%). The chronological test rows were excluded from fitting; prior v2 results used the same period, so treat v3 test scores as exploratory rather than a fresh blind estimate.

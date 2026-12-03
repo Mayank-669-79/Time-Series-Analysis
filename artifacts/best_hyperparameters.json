@@ -1,0 +1,63 @@
+{
+  "best_params": {
+    "embed_dim": 96,
+    "num_heads": 8,
+    "ff_dim": 64,
+    "num_layers": 1,
+    "dropout": 0.28226345557043153,
+    "learning_rate": 0.00014808945119975197,
+    "batch_size": 64,
+    "weight_decay": 0.00010057690178153979
+  },
+  "best_value": 0.6775258863436388,
+  "completed_trials": 14,
+  "target_total_trials": 30,
+  "study_name": "nifty500_transformer_tpe_walk_forward_7201993247aa_search_v3_folds1",
+  "updated_at": "2026-11-29T23:58:11",
+  "dataset_signature": "7201993247aa",
+  "pilot_run": false,
+  "ticker_count": 501,
+  "start_date": "2015-01-01",
+  "end_date_exclusive": "2026-11-30",
+  "tpe_startup_trials": 20,
+  "search_space": {
+    "embed_dim": [
+      32,
+      64,
+      96,
+      128
+    ],
+    "num_heads": [
+      2,
+      4,
+      8
+    ],
+    "ff_dim": [
+      64,
+      128,
+      192,
+      256
+    ],
+    "num_layers": [
+      1,
+      4
+    ],
+    "dropout": [
+      0.1,
+      0.4
+    ],
+    "learning_rate": [
+      0.0001,
+      0.001
+    ],
+    "batch_size": [
+      16,
+      32,
+      64
+    ],
+    "weight_decay": [
+      1e-06,
+      0.0003
+    ]
+  }
+}

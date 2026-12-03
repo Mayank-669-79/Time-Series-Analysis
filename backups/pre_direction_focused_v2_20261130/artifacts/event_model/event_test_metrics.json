@@ -1,0 +1,37 @@
+{
+  "test_metrics": {
+    "mae": 0.04052090644836426,
+    "rmse": 0.053110937227704394,
+    "r2": -0.11630189418792725,
+    "direction_hit_rate": 0.5012019230769231,
+    "samples": 832
+  },
+  "naive_training_median_baseline": {
+    "mae": 0.0452420711517334,
+    "rmse": 0.058944325894117355,
+    "direction_hit_rate": 0.4723557692307692,
+    "fallback_rows": 28
+  },
+  "model_minus_baseline_mae_fraction": -0.004721164703369141,
+  "best_parameters": {
+    "embed_dim": 32,
+    "num_heads": 4,
+    "ff_dim": 64,
+    "num_layers": 2,
+    "dropout": 0.1983334359158494,
+    "learning_rate": 0.0017909223720777596,
+    "batch_size": 16,
+    "weight_decay": 0.0008087411777442792
+  },
+  "epochs_used": 18,
+  "test_split_date": "2024-10-04",
+  "unique_usable_event_dates": 99,
+  "gpu": {
+    "device": "cuda:0",
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_gib": 6.0,
+    "amp_dtype": "bfloat16"
+  },
+  "interpretation": "Returns are regression targets. There is no classification accuracy score for the realized-return target. Direction hit rate is reported separately.",
+  "data_caveat": "Results apply only to event/instrument rows with observed prices. Event notes, provided expected direction, and synthetic impact scores were excluded from the model."
+}

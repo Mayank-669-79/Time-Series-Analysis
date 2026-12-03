@@ -1,0 +1,78 @@
+2026-11-29 12:51:10,452 | INFO | Tuning execution device: NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-11-29 12:51:10,535 | INFO | Optuna study has 0 completed trials; running 1 to reach 1 total. Pruning is disabled.
+2026-11-29 12:51:13,525 | INFO | Trial 0 fold 1 score=0.68313 AP=0.1523 MAE=0.03810 F1=0.2957
+2026-11-29 12:51:13,645 | INFO | Trial 0 finished with state=COMPLETE value=0.6831268954598877
+2026-11-29 12:51:13,645 | INFO | Synthetic CUDA tuning smoke passed: score=0.68313
+2026-11-29 12:57:32,965 | INFO | Tuning execution device: NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-11-29 12:57:33,070 | INFO | Optuna study has 0 completed trials; running 1 to reach 1 total. Pruning is disabled.
+2026-11-29 12:57:35,771 | INFO | Trial 0 fold 1 score=0.68313 AP=0.1523 MAE=0.03810 F1=0.2957
+2026-11-29 12:57:35,873 | INFO | Trial 0 finished with state=COMPLETE value=0.6831268954598877
+2026-11-29 12:57:35,874 | INFO | Synthetic CUDA tuning smoke passed: score=0.68313
+2026-11-29 13:01:52,235 | INFO | Tuning execution device: NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-11-29 13:01:52,269 | INFO | Preparing 3 ticker symbols from 2024-01-01 through 2025-01-01 (end exclusive).
+2026-11-29 13:01:52,420 | INFO | Price history ready: 3/3 tickers, 738 rows; 0 failed
+2026-11-29 13:01:52,868 | INFO | Saved feature panel C:\Users\asus\Desktop\Time series project\data\pilots\ad8c8fbb7b37\featured_panel.parquet (738 rows); sequence samples=576 event rate=14.062%
+2026-11-29 13:01:53,598 | INFO | Optuna study has 0 completed trials; running 1 to reach 1 total. Pruning is disabled.
+2026-11-29 13:03:02,993 | INFO | Tuning execution device: NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-11-29 13:03:03,000 | INFO | Preparing 3 ticker symbols from 2024-01-01 through 2025-01-01 (end exclusive).
+2026-11-29 13:03:03,030 | INFO | Price history ready: 3/3 tickers, 738 rows; 0 failed
+2026-11-29 13:03:03,078 | INFO | Saved feature panel C:\Users\asus\Desktop\Time series project\data\pilots\ad8c8fbb7b37\featured_panel.parquet (738 rows); sequence samples=576 event rate=14.062%
+2026-11-29 13:03:03,641 | INFO | Optuna study has 0 completed trials; running 1 to reach 1 total. Pruning is disabled.
+2026-11-29 13:03:08,861 | INFO | Trial 1 fold 1 score=0.56344 AP=0.3602 MAE=0.04083 F1=0.3913
+2026-11-29 13:03:09,064 | INFO | Trial 1 finished with state=COMPLETE value=0.5634397852922259
+2026-11-29 13:03:09,075 | INFO | Tuning complete. Best composite validation score 0.56344; parameters: {'embed_dim': 64, 'num_heads': 2, 'ff_dim': 128, 'num_layers': 3, 'dropout': 0.10514612357395062, 'learning_rate': 0.002708160864249967, 'batch_size': 16, 'weight_decay': 3.549878832196506e-06}
+2026-11-29 13:03:09,075 | INFO | Saved hyperparameters to C:\Users\asus\Desktop\Time series project\artifacts\pilots\ad8c8fbb7b37\best_hyperparameters.json
+2026-11-29 13:24:58,336 | INFO | Tuning execution device: NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-11-29 13:24:58,343 | INFO | Preparing 501 ticker symbols from 2015-01-01 through 2026-11-30 (end exclusive).
+2026-11-29 13:25:57,317 | INFO | Price history ready: 499/501 tickers, 1,154,029 rows; 2 failed
+2026-11-29 13:26:03,535 | INFO | Saved feature panel C:\Users\asus\Desktop\Time series project\data\featured_panel.parquet (1,154,029 rows); sequence samples=1,123,478 event rate=13.052%
+2026-11-29 13:26:04,369 | INFO | Optuna study has 0 completed trials; running 30 to reach 30 total. Pruning is disabled.
+2026-11-29 15:26:22,371 | INFO | Tuning execution device: NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-11-29 15:26:23,430 | INFO | Reusing saved feature panel C:\Users\asus\Desktop\Time series project\data\featured_panel.parquet (1,154,029 rows) and study nifty500_transformer_tpe_walk_forward_7201993247aa; downloads and panel writes are disabled.
+2026-11-29 15:26:25,742 | INFO | Saved feature panel C:\Users\asus\Desktop\Time series project\data\featured_panel.parquet (1,154,029 rows); sequence samples=1,123,478 event rate=13.052%
+2026-11-29 15:26:25,980 | INFO | Optuna study has 0 completed trials; target=30, extra numerical-failure allowance=15. Pruning is disabled.
+2026-11-29 15:34:59,873 | INFO | Tuning execution device: NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-11-29 15:35:00,824 | INFO | Reusing saved feature panel C:\Users\asus\Desktop\Time series project\data\featured_panel.parquet (1,154,029 rows); downloads and panel writes are disabled.
+2026-11-29 15:35:00,824 | INFO | Starting versioned Optuna study nifty500_transformer_tpe_walk_forward_7201993247aa_search_v2; prior study history remains unchanged.
+2026-11-29 15:35:02,462 | INFO | Loaded feature panel C:\Users\asus\Desktop\Time series project\data\featured_panel.parquet (1,154,029 rows); sequence samples=1,123,478 event rate=13.052%
+2026-11-29 15:35:02,701 | INFO | Optuna study has 0 completed trials; target=30, extra numerical-failure allowance=15. Pruning is disabled.
+2026-11-29 15:39:49,050 | INFO | Trial 0 fold 1 score=0.67407 AP=0.1961 MAE=0.03987 F1=0.2742
+2026-11-29 15:56:29,130 | INFO | Trial 0 fold 2 score=0.67674 AP=0.2145 MAE=0.04696 F1=0.2709
+2026-11-29 16:11:44,293 | INFO | Tuning execution device: NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-11-29 16:11:45,352 | INFO | Reusing saved feature panel C:\Users\asus\Desktop\Time series project\data\featured_panel.parquet (1,154,029 rows); downloads and panel writes are disabled.
+2026-11-29 16:11:45,353 | INFO | Starting versioned Optuna study nifty500_transformer_tpe_walk_forward_7201993247aa_search_v3_folds1; prior study history remains unchanged.
+2026-11-29 16:11:46,740 | INFO | Loaded feature panel C:\Users\asus\Desktop\Time series project\data\featured_panel.parquet (1,154,029 rows); sequence samples=1,123,478 event rate=13.052%
+2026-11-29 16:11:46,856 | INFO | Optuna study has 0 completed trials; target=30, extra numerical-failure allowance=15. Pruning is disabled.
+2026-11-29 16:27:25,444 | INFO | Trial 0 fold 1 score=0.68099 AP=0.1910 MAE=0.04246 F1=0.2606
+2026-11-29 16:27:25,639 | INFO | Trial 0 finished with state=COMPLETE value=0.6809899542498951
+2026-11-29 16:33:35,581 | INFO | Tuning execution device: NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-11-29 16:33:36,871 | INFO | Reusing saved feature panel C:\Users\asus\Desktop\Time series project\data\featured_panel.parquet (1,154,029 rows); downloads and panel writes are disabled.
+2026-11-29 16:33:36,871 | INFO | Resuming versioned Optuna study nifty500_transformer_tpe_walk_forward_7201993247aa_search_v3_folds1.
+2026-11-29 16:33:38,380 | INFO | Loaded feature panel C:\Users\asus\Desktop\Time series project\data\featured_panel.parquet (1,154,029 rows); sequence samples=1,123,478 event rate=13.052%
+2026-11-29 16:33:38,506 | INFO | Optuna study has 1 completed trials; target=30, extra numerical-failure allowance=15. Pruning is disabled.
+2026-11-29 16:47:55,390 | INFO | Trial 2 fold 1 score=0.67888 AP=0.1943 MAE=0.04251 F1=0.2594
+2026-11-29 16:47:55,588 | INFO | Trial 2 finished with state=COMPLETE value=0.6788755810164355
+2026-11-29 17:04:04,418 | INFO | Trial 3 fold 1 score=0.67753 AP=0.1965 MAE=0.04258 F1=0.2594
+2026-11-29 17:04:04,597 | INFO | Trial 3 finished with state=COMPLETE value=0.6775258863436388
+2026-11-29 17:31:23,750 | INFO | Trial 4 fold 1 score=0.68056 AP=0.1918 MAE=0.04249 F1=0.2596
+2026-11-29 17:31:23,954 | INFO | Trial 4 finished with state=COMPLETE value=0.6805612701174544
+2026-11-29 18:04:23,114 | INFO | Trial 5 fold 1 score=0.67779 AP=0.1955 MAE=0.04243 F1=0.2611
+2026-11-29 18:04:23,274 | INFO | Trial 5 finished with state=COMPLETE value=0.677789476344208
+2026-11-29 18:13:39,392 | INFO | Trial 6 fold 1 score=0.67838 AP=0.1949 MAE=0.04249 F1=0.2591
+2026-11-29 18:13:39,555 | INFO | Trial 6 finished with state=COMPLETE value=0.6783840260661811
+2026-11-29 19:01:07,480 | INFO | Trial 7 fold 1 score=0.68051 AP=0.1920 MAE=0.04254 F1=0.2584
+2026-11-29 19:01:07,639 | INFO | Trial 7 finished with state=COMPLETE value=0.6805138889369409
+2026-11-29 19:48:26,222 | INFO | Trial 8 fold 1 score=0.70024 AP=0.1636 MAE=0.04247 F1=0.2449
+2026-11-29 19:48:26,386 | INFO | Trial 8 finished with state=COMPLETE value=0.7002413096914271
+2026-11-29 21:31:27,496 | INFO | Trial 9 fold 1 score=0.68930 AP=0.1792 MAE=0.04247 F1=0.2513
+2026-11-29 21:31:27,672 | INFO | Trial 9 finished with state=COMPLETE value=0.6892966556937391
+2026-11-29 21:49:41,196 | INFO | Trial 10 fold 1 score=0.67866 AP=0.1942 MAE=0.04241 F1=0.2591
+2026-11-29 21:49:41,345 | INFO | Trial 10 finished with state=COMPLETE value=0.678662719805126
+2026-11-29 21:56:23,948 | INFO | Trial 11 fold 1 score=0.67869 AP=0.1943 MAE=0.04245 F1=0.2592
+2026-11-29 21:56:24,091 | INFO | Trial 11 finished with state=COMPLETE value=0.6786877103874817
+2026-11-29 22:16:56,559 | INFO | Trial 12 fold 1 score=0.68186 AP=0.1898 MAE=0.04246 F1=0.2596
+2026-11-29 22:16:56,709 | INFO | Trial 12 finished with state=COMPLETE value=0.681862930855665
+2026-11-29 22:22:50,016 | INFO | Trial 13 fold 1 score=0.67957 AP=0.1931 MAE=0.04246 F1=0.2568
+2026-11-29 22:22:50,314 | INFO | Trial 13 finished with state=COMPLETE value=0.6795742443501746
+2026-11-29 23:58:09,689 | INFO | Trial 14 fold 1 score=0.68627 AP=0.1833 MAE=0.04241 F1=0.2507
+2026-11-29 23:58:11,309 | INFO | Trial 14 finished with state=COMPLETE value=0.6862677248864412

@@ -1,0 +1,62 @@
+{
+  "test_metrics": {
+    "mae": 0.04178985580801964,
+    "rmse": 0.053637543297379894,
+    "r2": -0.1385483741760254,
+    "direction_hit_rate": 0.4807692307692308,
+    "date_weighted_direction_hit_rate": 0.3261437908496732,
+    "balanced_direction_accuracy": 0.47822266552674075,
+    "direction_sensitivity_up": 0.493801652892562,
+    "direction_specificity_down": 0.46264367816091956,
+    "mean_up_score": 0.4998603605007093,
+    "regression_sign_hit_rate": 0.4831730769230769,
+    "samples": 832,
+    "event_dates": 30
+  },
+  "naive_training_median_baseline": {
+    "mae": 0.0452420711517334,
+    "rmse": 0.058944329619407654,
+    "direction_hit_rate": 0.4723557692307692,
+    "fallback_rows": 28
+  },
+  "direction_baselines": {
+    "training_majority": {
+      "predicted_direction": "UP",
+      "training_up_fraction": 0.512607753276825,
+      "test_hit_rate": 0.5817307692307693,
+      "date_weighted_test_hit_rate": 0.7078431372549019
+    },
+    "category_group_majority": {
+      "test_hit_rate": 0.5180288461538461,
+      "date_weighted_test_hit_rate": 0.6732026143790849
+    },
+    "category_and_instrument_majority": {
+      "test_hit_rate": 0.45072115384615385,
+      "date_weighted_test_hit_rate": 0.6366013071895424
+    }
+  },
+  "direction_hit_rate_improvement_over_training_majority": -0.10096153846153849,
+  "model_minus_baseline_mae_fraction": -0.0034522153437137604,
+  "best_parameters": {
+    "embed_dim": 16,
+    "num_heads": 1,
+    "ff_dim": 128,
+    "num_layers": 1,
+    "dropout": 0.16017014708244845,
+    "learning_rate": 0.0014656156002049528,
+    "batch_size": 16,
+    "weight_decay": 4.137805367142157e-05,
+    "direction_loss_weight": 0.6
+  },
+  "epochs_used": 7,
+  "test_split_date": "2024-10-04",
+  "unique_usable_event_dates": 99,
+  "gpu": {
+    "device": "cuda:0",
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_gib": 6.0,
+    "amp_dtype": "bfloat16"
+  },
+  "interpretation": "The model has separate five-session return and binary direction heads. Up_Score_Uncalibrated is a sigmoid score, not a calibrated probability.",
+  "data_caveat": "Results apply only to event/instrument rows with observed prices. Event notes, provided expected direction, and synthetic impact scores were excluded from the model."
+}

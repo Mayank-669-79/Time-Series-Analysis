@@ -1,0 +1,42 @@
+{
+  "source_tickers": 3,
+  "downloaded_tickers": 3,
+  "failed_tickers": [],
+  "price_rows": 738,
+  "feature_rows": 738,
+  "sequence_rows": 576,
+  "event_rate": 0.140625,
+  "horizon_sessions": 5,
+  "event_label": "abs(forward return) >= trailing absolute log-return quantile * sqrt(horizon)",
+  "walk_forward_folds": [
+    {
+      "fold": 1,
+      "train_rows": 231,
+      "val_rows": 228,
+      "train_anchor_end": "2024-07-08",
+      "train_target_end": "2024-07-15",
+      "validation_start": "2024-07-16",
+      "validation_end": "2024-11-01",
+      "event_rate": 0.11842105263157894
+    }
+  ],
+  "test_period_excluded_from_tuning": true,
+  "scaler_policy": "fit separately per fold using input rows no later than the last training anchor",
+  "best_params": {
+    "embed_dim": 64,
+    "num_heads": 2,
+    "ff_dim": 128,
+    "num_layers": 3,
+    "dropout": 0.10514612357395062,
+    "learning_rate": 0.002708160864249967,
+    "batch_size": 16,
+    "weight_decay": 3.549878832196506e-06
+  },
+  "best_value": 0.5634397852922259,
+  "completed_trials": 1,
+  "dataset_signature": "ad8c8fbb7b37",
+  "pilot_run": true,
+  "panel_path": "C:\\Users\\asus\\Desktop\\Time series project\\data\\pilots\\ad8c8fbb7b37\\featured_panel.parquet",
+  "study_path": "C:\\Users\\asus\\Desktop\\Time series project\\data\\pilots\\ad8c8fbb7b37\\nifty500_optuna.sqlite3",
+  "updated_at": "2026-11-29T13:03:09"
+}

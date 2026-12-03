@@ -1,0 +1,33 @@
+{
+  "best_params": {
+    "embed_dim": 32,
+    "num_heads": 4,
+    "ff_dim": 64,
+    "num_layers": 2,
+    "dropout": 0.1983334359158494,
+    "learning_rate": 0.0017909223720777596,
+    "batch_size": 16,
+    "weight_decay": 0.0008087411777442792
+  },
+  "best_value": 0.0344381220638752,
+  "best_epochs": 18,
+  "validation_metrics": {
+    "mae": 0.0344381220638752,
+    "rmse": 0.0486021032045754,
+    "r2": 0.14393848180770874,
+    "direction_hit_rate": 0.624113475177305
+  },
+  "validation_residual_quantiles": {
+    "q05": -0.07941662520170212,
+    "q95": 0.0677906945347786
+  },
+  "completed_trials": 30,
+  "target_total_trials": 30,
+  "study_name": "nifty50_event_tpe_c488b235c9",
+  "updated_at": "2026-11-30T02:13:01",
+  "outer_train_ratio": 0.7,
+  "test_start_date": "2024-10-04",
+  "inner_validation_start_date": "2022-05-04",
+  "unique_event_date_split": true,
+  "forward_label_purge_sessions": 5
+}

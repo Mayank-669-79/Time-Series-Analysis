@@ -1,0 +1,3 @@
+event_date,event_name,category,affected_ticker,suggested_event_window_days,status,source_url,notes
+2026-12-02,RBI MPC meeting window (2-4 Dec 2026),Monetary policy / rates,,5,official meeting window; decision timing not stated,https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=62422,Use the first scheduled meeting day as the scenario date; update if RBI publishes a decision date.
+2027-02-03,RBI MPC meeting window (3-5 Feb 2027),Monetary policy / rates,,5,official meeting window; decision timing not stated,https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=62422,Use the first scheduled meeting day as the scenario date; update if RBI publishes a decision date.

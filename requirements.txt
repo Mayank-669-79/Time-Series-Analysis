@@ -1,0 +1,9 @@
+# Install PyTorch separately from the CUDA wheel index in setup.ps1.
+numpy>=2.0,<3
+pandas>=2.2,<4
+scikit-learn>=1.6,<2
+yfinance>=0.2.66,<2
+optuna>=4.4,<5
+requests>=2.32,<3
+pyarrow>=19,<30
+pytest>=8,<10

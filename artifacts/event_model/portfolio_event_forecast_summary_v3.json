@@ -1,0 +1,16 @@
+{
+  "event_date": "2027-02-03",
+  "event_name": "RBI MPC meeting window (3-5 Feb 2027)",
+  "category": "Monetary policy / rates",
+  "current_portfolio_value_inr": 369618.19482421875,
+  "estimated_five_session_pnl_inr": 7415.955164551735,
+  "estimated_five_session_return_percent": 2.0063826046438487,
+  "lower_pnl_inr": -14673.178793528801,
+  "upper_pnl_inr": 46363.395438584324,
+  "assets_forecast": 5,
+  "model_gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "warning": "A return estimate from historical event responses is not a guaranteed outcome. Stock-specific earnings records in the source are sparse and may have low support.",
+  "price_fetch_status": {
+    "downloaded_and_cached": 6
+  }
+}

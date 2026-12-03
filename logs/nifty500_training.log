@@ -1,0 +1,6 @@
+2026-11-29 12:51:27,890 | INFO | Training execution device: NVIDIA GeForce RTX 3050 6GB Laptop GPU (6.00 GiB VRAM)
+2026-11-29 12:51:30,219 | INFO | epoch=1 train_loss=0.77084 val_AP=0.1705 val_MAE=0.04053 val_F1=0.2912 score=0.67618
+2026-11-29 12:51:30,242 | INFO | Training smoke passed on NVIDIA GeForce RTX 3050 6GB Laptop GPU; val AP=0.1705, MAE=0.04053
+2026-11-29 12:57:51,532 | INFO | Training execution device: NVIDIA GeForce RTX 3050 6GB Laptop GPU (6.00 GiB VRAM)
+2026-11-29 12:57:55,673 | INFO | epoch=1 train_loss=0.77084 val_AP=0.1705 val_MAE=0.04053 val_F1=0.2912 score=0.67618
+2026-11-29 12:57:55,740 | INFO | Training smoke passed on NVIDIA GeForce RTX 3050 6GB Laptop GPU; val AP=0.1705, MAE=0.04053

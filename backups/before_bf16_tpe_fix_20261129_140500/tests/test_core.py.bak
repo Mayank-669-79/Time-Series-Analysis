@@ -1,0 +1,106 @@
+from __future__ import annotations
+
+import json
+import importlib.util
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+from project_core import (  # noqa: E402
+    FEATURE_COLUMNS, build_feature_panel, make_sequence_data,
+    load_config, make_synthetic_prices, normalize_ticker, scaler_for_cutoff,
+)
+
+
+def small_config():
+    return {
+        "forecast_horizon": 5,
+        "lookback": 24,
+        "event_lookback": 40,
+        "event_quantile": 0.88,
+        "feature_columns": FEATURE_COLUMNS,
+    }
+
+
+def test_features_and_targets_are_forward_aligned():
+    prices = make_synthetic_prices(tickers=6, days=220, seed=777)
+    panel = build_feature_panel(prices, small_config())
+    sample = panel.loc[panel["Ticker"] == panel["Ticker"].iloc[0]].sort_values("Date").reset_index(drop=True)
+    index = 100
+    assert sample.loc[index, "Target_Date"] > sample.loc[index, "Date"]
+    expected = sample.loc[index + 5, "Close"] / sample.loc[index, "Close"] - 1
+    assert np.isclose(sample.loc[index, "Target_Return"], expected)
+    assert sample["Target_Event"].iloc[-5:].isna().all()
+    assert set(sample["Target_Event"].dropna().unique()).issubset({0.0, 1.0})
+
+
+def test_sequences_and_scaler_use_only_pre_cutoff_rows():
+    prices = make_synthetic_prices(tickers=6, days=220, seed=778)
+    panel = build_feature_panel(prices, small_config())
+    data = make_sequence_data(panel, small_config())
+    assert len(data.samples) > 1000
+    assert data.samples["Target_Event"].nunique() == 2
+    cutoff = pd.Timestamp(data.samples["Date"].sort_values().iloc[len(data.samples) // 2])
+    scaler = scaler_for_cutoff(data, cutoff)
+    rows = []
+    for ticker, frame in panel.groupby("Ticker"):
+        features = frame.loc[pd.to_datetime(frame["Date"]) <= cutoff, FEATURE_COLUMNS].to_numpy(float)
+        rows.append(features[np.isfinite(features).all(axis=1)])
+    expected_mean = np.concatenate(rows, axis=0).mean(axis=0)
+    assert np.allclose(scaler.mean_, expected_mean)
+
+
+def test_ticker_normalization():
+    assert normalize_ticker(" tcs ") == "TCS.NS"
+    assert normalize_ticker("RELIANCE.NS") == "RELIANCE.NS"
+
+
+def _load_script_module(name, filename):
+    spec = importlib.util.spec_from_file_location(name, PROJECT_ROOT / filename)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def test_walk_forward_folds_purge_forward_targets():
+    prices = make_synthetic_prices(tickers=6, days=240, seed=779)
+    panel = build_feature_panel(prices, small_config())
+    data = make_sequence_data(panel, small_config())
+    module = _load_script_module("preprocess_tune", "01_preprocess_tune.py")
+    folds = module.build_walk_forward_folds(data.samples, n_folds=2, test_ratio=0.15)
+    assert len(folds) == 2
+    for fold in folds:
+        assert fold["train"]["Date"].max() < fold["validation"]["Date"].min()
+        assert fold["train"]["Target_Date"].max() < fold["validation"]["Date"].min()
+
+
+def test_final_split_keeps_validation_and_test_out_of_training_targets():
+    prices = make_synthetic_prices(tickers=6, days=240, seed=780)
+    panel = build_feature_panel(prices, small_config())
+    data = make_sequence_data(panel, small_config())
+    module = _load_script_module("train_transformer", "02_train_transformer.py")
+    train, validation, test, _, _ = module.chronological_split(data.samples, 0.7, 0.15)
+    assert train["Target_Date"].max() < validation["Date"].min()
+    assert validation["Target_Date"].max() < test["Date"].min()
+
+
+def test_optuna_search_space_uses_configured_feedforward_choices():
+    import optuna
+    module = _load_script_module("preprocess_tune_search", "01_preprocess_tune.py")
+    config = load_config()
+    captured = {}
+
+    def objective(trial):
+        captured.update(module.suggest_params(trial, config))
+        return 0.0
+
+    study = optuna.create_study(direction="minimize")
+    study.optimize(objective, n_trials=1)
+    assert captured["ff_dim"] in config["search_space"]["ff_dim"]
+    assert captured["embed_dim"] % captured["num_heads"] == 0
+

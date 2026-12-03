@@ -1,0 +1,189 @@
+2026-11-30 02:14:01,941 | INFO | Final fit on 3133 event-stock samples through 2024-08-01; untouched test begins 2024-10-04; GPU=NVIDIA GeForce RTX 3050 6GB Laptop GPU, AMP=bfloat16, epochs=18.
+2026-11-30 02:14:05,558 | INFO | epoch=1 train_huber=0.057945 val_MAE=5.79450% precision=bfloat16
+2026-11-30 02:14:06,829 | INFO | epoch=2 train_huber=0.040159 val_MAE=4.01587% precision=bfloat16
+2026-11-30 02:14:08,313 | INFO | epoch=3 train_huber=0.037204 val_MAE=3.72040% precision=bfloat16
+2026-11-30 02:14:09,469 | INFO | epoch=4 train_huber=0.035494 val_MAE=3.54937% precision=bfloat16
+2026-11-30 02:14:10,588 | INFO | epoch=5 train_huber=0.034910 val_MAE=3.49105% precision=bfloat16
+2026-11-30 02:14:11,682 | INFO | epoch=6 train_huber=0.034323 val_MAE=3.43233% precision=bfloat16
+2026-11-30 02:14:12,851 | INFO | epoch=7 train_huber=0.034279 val_MAE=3.42787% precision=bfloat16
+2026-11-30 02:14:14,015 | INFO | epoch=8 train_huber=0.033838 val_MAE=3.38379% precision=bfloat16
+2026-11-30 02:14:15,177 | INFO | epoch=9 train_huber=0.033549 val_MAE=3.35493% precision=bfloat16
+2026-11-30 02:14:16,344 | INFO | epoch=10 train_huber=0.033433 val_MAE=3.34334% precision=bfloat16
+2026-11-30 02:14:17,502 | INFO | epoch=11 train_huber=0.033539 val_MAE=3.35390% precision=bfloat16
+2026-11-30 02:14:18,693 | INFO | epoch=12 train_huber=0.032674 val_MAE=3.26739% precision=bfloat16
+2026-11-30 02:14:19,841 | INFO | epoch=13 train_huber=0.032731 val_MAE=3.27313% precision=bfloat16
+2026-11-30 02:14:20,988 | INFO | epoch=14 train_huber=0.032452 val_MAE=3.24519% precision=bfloat16
+2026-11-30 02:14:22,129 | INFO | epoch=15 train_huber=0.031913 val_MAE=3.19135% precision=bfloat16
+2026-11-30 02:14:23,521 | INFO | epoch=16 train_huber=0.031896 val_MAE=3.18957% precision=bfloat16
+2026-11-30 02:14:25,040 | INFO | epoch=17 train_huber=0.031493 val_MAE=3.14933% precision=bfloat16
+2026-11-30 02:14:26,432 | INFO | epoch=18 train_huber=0.031741 val_MAE=3.17414% precision=bfloat16
+2026-11-30 02:14:26,543 | INFO | Held-out test: MAE=3.9682% RMSE=5.2057% R2=-0.0724 direction hit rate=52.5%; training-median baseline MAE=4.5242%.
+2026-11-30 02:14:26,543 | INFO | Saved event model and held-out predictions under C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model.
+2026-11-30 11:41:33,558 | INFO | Final fit on 3133 event-stock samples through 2024-08-01; untouched test begins 2024-10-04; GPU=NVIDIA GeForce RTX 3050 6GB Laptop GPU, AMP=bfloat16, epochs=18.
+2026-11-30 11:41:38,508 | INFO | epoch=1 train_huber=0.057869 val_MAE=5.78695% precision=bfloat16
+2026-11-30 11:41:40,379 | INFO | epoch=2 train_huber=0.040158 val_MAE=4.01580% precision=bfloat16
+2026-11-30 11:41:42,230 | INFO | epoch=3 train_huber=0.037285 val_MAE=3.72853% precision=bfloat16
+2026-11-30 11:41:43,765 | INFO | epoch=4 train_huber=0.035487 val_MAE=3.54868% precision=bfloat16
+2026-11-30 11:41:44,928 | INFO | epoch=5 train_huber=0.034875 val_MAE=3.48750% precision=bfloat16
+2026-11-30 11:41:46,143 | INFO | epoch=6 train_huber=0.034316 val_MAE=3.43163% precision=bfloat16
+2026-11-30 11:41:47,416 | INFO | epoch=7 train_huber=0.034345 val_MAE=3.43452% precision=bfloat16
+2026-11-30 11:41:48,673 | INFO | epoch=8 train_huber=0.033823 val_MAE=3.38231% precision=bfloat16
+2026-11-30 11:41:49,904 | INFO | epoch=9 train_huber=0.033490 val_MAE=3.34897% precision=bfloat16
+2026-11-30 11:41:51,190 | INFO | epoch=10 train_huber=0.033458 val_MAE=3.34576% precision=bfloat16
+2026-11-30 11:41:52,447 | INFO | epoch=11 train_huber=0.033103 val_MAE=3.31033% precision=bfloat16
+2026-11-30 11:41:53,666 | INFO | epoch=12 train_huber=0.032600 val_MAE=3.26004% precision=bfloat16
+2026-11-30 11:41:54,825 | INFO | epoch=13 train_huber=0.032796 val_MAE=3.27958% precision=bfloat16
+2026-11-30 11:41:55,949 | INFO | epoch=14 train_huber=0.032207 val_MAE=3.22067% precision=bfloat16
+2026-11-30 11:41:57,080 | INFO | epoch=15 train_huber=0.032169 val_MAE=3.21693% precision=bfloat16
+2026-11-30 11:41:58,223 | INFO | epoch=16 train_huber=0.031942 val_MAE=3.19417% precision=bfloat16
+2026-11-30 11:41:59,404 | INFO | epoch=17 train_huber=0.031134 val_MAE=3.11336% precision=bfloat16
+2026-11-30 11:42:00,595 | INFO | epoch=18 train_huber=0.032063 val_MAE=3.20627% precision=bfloat16
+2026-11-30 11:42:00,686 | INFO | Held-out test: MAE=4.0521% RMSE=5.3111% R2=-0.1163 direction hit rate=50.1%; training-median baseline MAE=4.5242%.
+2026-11-30 11:42:00,686 | INFO | Saved event model and held-out predictions under C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model.
+2026-11-30 11:46:48,755 | INFO | Final fit on 3133 event-stock samples through 2024-08-01; untouched test begins 2024-10-04; GPU=NVIDIA GeForce RTX 3050 6GB Laptop GPU, AMP=bfloat16, epochs=40.
+2026-11-30 11:46:52,254 | INFO | epoch=1 train_huber=0.057869 val_MAE=5.78695% precision=bfloat16
+2026-11-30 11:46:53,891 | INFO | epoch=2 train_huber=0.040158 val_MAE=4.01580% precision=bfloat16
+2026-11-30 11:46:55,469 | INFO | epoch=3 train_huber=0.037285 val_MAE=3.72853% precision=bfloat16
+2026-11-30 11:46:56,873 | INFO | epoch=4 train_huber=0.035487 val_MAE=3.54868% precision=bfloat16
+2026-11-30 11:46:58,138 | INFO | epoch=5 train_huber=0.034875 val_MAE=3.48750% precision=bfloat16
+2026-11-30 11:46:59,418 | INFO | epoch=6 train_huber=0.034316 val_MAE=3.43163% precision=bfloat16
+2026-11-30 11:47:00,672 | INFO | epoch=7 train_huber=0.034345 val_MAE=3.43452% precision=bfloat16
+2026-11-30 11:47:01,969 | INFO | epoch=8 train_huber=0.033823 val_MAE=3.38231% precision=bfloat16
+2026-11-30 11:47:03,277 | INFO | epoch=9 train_huber=0.033490 val_MAE=3.34897% precision=bfloat16
+2026-11-30 11:47:04,601 | INFO | epoch=10 train_huber=0.033458 val_MAE=3.34576% precision=bfloat16
+2026-11-30 11:47:05,915 | INFO | epoch=11 train_huber=0.033103 val_MAE=3.31033% precision=bfloat16
+2026-11-30 11:47:07,128 | INFO | epoch=12 train_huber=0.032600 val_MAE=3.26004% precision=bfloat16
+2026-11-30 11:47:08,342 | INFO | epoch=13 train_huber=0.032796 val_MAE=3.27958% precision=bfloat16
+2026-11-30 11:47:09,506 | INFO | epoch=14 train_huber=0.032207 val_MAE=3.22067% precision=bfloat16
+2026-11-30 11:47:10,776 | INFO | epoch=15 train_huber=0.032169 val_MAE=3.21693% precision=bfloat16
+2026-11-30 11:47:11,947 | INFO | epoch=16 train_huber=0.031942 val_MAE=3.19417% precision=bfloat16
+2026-11-30 11:47:13,120 | INFO | epoch=17 train_huber=0.031134 val_MAE=3.11336% precision=bfloat16
+2026-11-30 11:47:14,386 | INFO | epoch=18 train_huber=0.032063 val_MAE=3.20627% precision=bfloat16
+2026-11-30 11:47:15,817 | INFO | epoch=19 train_huber=0.031719 val_MAE=3.17189% precision=bfloat16
+2026-11-30 11:47:17,048 | INFO | epoch=20 train_huber=0.030991 val_MAE=3.09906% precision=bfloat16
+2026-11-30 11:47:18,295 | INFO | epoch=21 train_huber=0.030565 val_MAE=3.05645% precision=bfloat16
+2026-11-30 11:47:19,719 | INFO | epoch=22 train_huber=0.030067 val_MAE=3.00673% precision=bfloat16
+2026-11-30 11:47:21,136 | INFO | epoch=23 train_huber=0.030043 val_MAE=3.00426% precision=bfloat16
+2026-11-30 11:47:22,619 | INFO | epoch=24 train_huber=0.030224 val_MAE=3.02242% precision=bfloat16
+2026-11-30 11:47:24,110 | INFO | epoch=25 train_huber=0.029886 val_MAE=2.98860% precision=bfloat16
+2026-11-30 11:47:25,401 | INFO | epoch=26 train_huber=0.029887 val_MAE=2.98868% precision=bfloat16
+2026-11-30 11:47:26,679 | INFO | epoch=27 train_huber=0.029866 val_MAE=2.98663% precision=bfloat16
+2026-11-30 11:47:27,972 | INFO | epoch=28 train_huber=0.029681 val_MAE=2.96805% precision=bfloat16
+2026-11-30 11:47:29,143 | INFO | epoch=29 train_huber=0.028736 val_MAE=2.87357% precision=bfloat16
+2026-11-30 11:47:30,406 | INFO | epoch=30 train_huber=0.029307 val_MAE=2.93070% precision=bfloat16
+2026-11-30 11:47:31,643 | INFO | epoch=31 train_huber=0.028623 val_MAE=2.86234% precision=bfloat16
+2026-11-30 11:47:32,815 | INFO | epoch=32 train_huber=0.028613 val_MAE=2.86133% precision=bfloat16
+2026-11-30 11:47:34,105 | INFO | epoch=33 train_huber=0.028279 val_MAE=2.82790% precision=bfloat16
+2026-11-30 11:47:35,287 | INFO | epoch=34 train_huber=0.028411 val_MAE=2.84105% precision=bfloat16
+2026-11-30 11:47:36,494 | INFO | epoch=35 train_huber=0.028589 val_MAE=2.85894% precision=bfloat16
+2026-11-30 11:47:37,783 | INFO | epoch=36 train_huber=0.027560 val_MAE=2.75601% precision=bfloat16
+2026-11-30 11:47:39,115 | INFO | epoch=37 train_huber=0.027458 val_MAE=2.74584% precision=bfloat16
+2026-11-30 11:47:40,402 | INFO | epoch=38 train_huber=0.027883 val_MAE=2.78826% precision=bfloat16
+2026-11-30 11:47:41,692 | INFO | epoch=39 train_huber=0.027842 val_MAE=2.78416% precision=bfloat16
+2026-11-30 11:47:43,005 | INFO | epoch=40 train_huber=0.027575 val_MAE=2.75745% precision=bfloat16
+2026-11-30 11:47:43,081 | INFO | Held-out test: MAE=4.4736% RMSE=5.9018% R2=-0.3784 direction hit rate=47.5%; training-median baseline MAE=4.5242%.
+2026-11-30 11:47:43,081 | INFO | Saved event model and held-out predictions under C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model.
+2026-11-30 11:48:43,566 | INFO | Final fit on 3133 event-stock samples through 2024-08-01; untouched test begins 2024-10-04; GPU=NVIDIA GeForce RTX 3050 6GB Laptop GPU, AMP=bfloat16, epochs=40.
+2026-11-30 11:48:46,578 | INFO | epoch=1 train_huber=0.057869 val_MAE=5.78695% precision=bfloat16
+2026-11-30 11:48:47,666 | INFO | epoch=2 train_huber=0.040158 val_MAE=4.01580% precision=bfloat16
+2026-11-30 11:48:48,774 | INFO | epoch=3 train_huber=0.037285 val_MAE=3.72853% precision=bfloat16
+2026-11-30 11:48:49,801 | INFO | epoch=4 train_huber=0.035487 val_MAE=3.54868% precision=bfloat16
+2026-11-30 11:48:50,878 | INFO | epoch=5 train_huber=0.034875 val_MAE=3.48750% precision=bfloat16
+2026-11-30 11:48:51,940 | INFO | epoch=6 train_huber=0.034316 val_MAE=3.43163% precision=bfloat16
+2026-11-30 11:48:53,156 | INFO | epoch=7 train_huber=0.034345 val_MAE=3.43452% precision=bfloat16
+2026-11-30 11:48:54,358 | INFO | epoch=8 train_huber=0.033823 val_MAE=3.38231% precision=bfloat16
+2026-11-30 11:48:55,539 | INFO | epoch=9 train_huber=0.033490 val_MAE=3.34897% precision=bfloat16
+2026-11-30 11:48:56,801 | INFO | epoch=10 train_huber=0.033458 val_MAE=3.34576% precision=bfloat16
+2026-11-30 11:48:57,996 | INFO | epoch=11 train_huber=0.033103 val_MAE=3.31033% precision=bfloat16
+2026-11-30 11:48:59,136 | INFO | epoch=12 train_huber=0.032600 val_MAE=3.26004% precision=bfloat16
+2026-11-30 11:49:00,328 | INFO | epoch=13 train_huber=0.032796 val_MAE=3.27958% precision=bfloat16
+2026-11-30 11:49:01,545 | INFO | epoch=14 train_huber=0.032207 val_MAE=3.22067% precision=bfloat16
+2026-11-30 11:49:02,764 | INFO | epoch=15 train_huber=0.032169 val_MAE=3.21693% precision=bfloat16
+2026-11-30 11:49:03,997 | INFO | epoch=16 train_huber=0.031942 val_MAE=3.19417% precision=bfloat16
+2026-11-30 11:49:05,202 | INFO | epoch=17 train_huber=0.031134 val_MAE=3.11336% precision=bfloat16
+2026-11-30 11:49:06,411 | INFO | epoch=18 train_huber=0.032063 val_MAE=3.20627% precision=bfloat16
+2026-11-30 11:49:07,602 | INFO | epoch=19 train_huber=0.031719 val_MAE=3.17189% precision=bfloat16
+2026-11-30 11:49:08,782 | INFO | epoch=20 train_huber=0.030991 val_MAE=3.09906% precision=bfloat16
+2026-11-30 11:49:10,049 | INFO | epoch=21 train_huber=0.030565 val_MAE=3.05645% precision=bfloat16
+2026-11-30 11:49:11,288 | INFO | epoch=22 train_huber=0.030067 val_MAE=3.00673% precision=bfloat16
+2026-11-30 11:49:12,531 | INFO | epoch=23 train_huber=0.030043 val_MAE=3.00426% precision=bfloat16
+2026-11-30 11:49:13,760 | INFO | epoch=24 train_huber=0.030224 val_MAE=3.02242% precision=bfloat16
+2026-11-30 11:49:15,021 | INFO | epoch=25 train_huber=0.029886 val_MAE=2.98860% precision=bfloat16
+2026-11-30 11:49:16,256 | INFO | epoch=26 train_huber=0.029887 val_MAE=2.98868% precision=bfloat16
+2026-11-30 11:49:17,460 | INFO | epoch=27 train_huber=0.029866 val_MAE=2.98663% precision=bfloat16
+2026-11-30 11:49:18,617 | INFO | epoch=28 train_huber=0.029681 val_MAE=2.96805% precision=bfloat16
+2026-11-30 11:49:19,836 | INFO | epoch=29 train_huber=0.028736 val_MAE=2.87357% precision=bfloat16
+2026-11-30 11:49:21,096 | INFO | epoch=30 train_huber=0.029307 val_MAE=2.93070% precision=bfloat16
+2026-11-30 11:49:22,572 | INFO | epoch=31 train_huber=0.028623 val_MAE=2.86234% precision=bfloat16
+2026-11-30 11:49:23,940 | INFO | epoch=32 train_huber=0.028613 val_MAE=2.86133% precision=bfloat16
+2026-11-30 11:49:25,249 | INFO | epoch=33 train_huber=0.028279 val_MAE=2.82790% precision=bfloat16
+2026-11-30 11:49:26,477 | INFO | epoch=34 train_huber=0.028411 val_MAE=2.84105% precision=bfloat16
+2026-11-30 11:49:27,749 | INFO | epoch=35 train_huber=0.028589 val_MAE=2.85894% precision=bfloat16
+2026-11-30 11:49:29,137 | INFO | epoch=36 train_huber=0.027560 val_MAE=2.75601% precision=bfloat16
+2026-11-30 11:49:30,338 | INFO | epoch=37 train_huber=0.027458 val_MAE=2.74584% precision=bfloat16
+2026-11-30 11:49:31,563 | INFO | epoch=38 train_huber=0.027883 val_MAE=2.78826% precision=bfloat16
+2026-11-30 11:49:32,797 | INFO | epoch=39 train_huber=0.027842 val_MAE=2.78416% precision=bfloat16
+2026-11-30 11:49:34,022 | INFO | epoch=40 train_huber=0.027575 val_MAE=2.75745% precision=bfloat16
+2026-11-30 11:49:34,108 | INFO | Held-out test: MAE=4.4736% RMSE=5.9018% R2=-0.3784 direction hit rate=47.5%; training-median baseline MAE=4.5242%.
+2026-11-30 11:49:34,108 | INFO | Saved event model and held-out predictions under C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model.
+2026-11-30 11:55:28,437 | INFO | Final fit on 3133 event-stock samples through 2024-08-01; untouched test begins 2024-10-04; GPU=NVIDIA GeForce RTX 3050 6GB Laptop GPU, AMP=bfloat16, epochs=18.
+2026-11-30 11:55:32,000 | INFO | epoch=1 train_huber=0.057869 val_MAE=5.78695% precision=bfloat16
+2026-11-30 11:55:33,283 | INFO | epoch=2 train_huber=0.040158 val_MAE=4.01580% precision=bfloat16
+2026-11-30 11:55:34,582 | INFO | epoch=3 train_huber=0.037285 val_MAE=3.72853% precision=bfloat16
+2026-11-30 11:55:36,033 | INFO | epoch=4 train_huber=0.035487 val_MAE=3.54868% precision=bfloat16
+2026-11-30 11:55:37,262 | INFO | epoch=5 train_huber=0.034875 val_MAE=3.48750% precision=bfloat16
+2026-11-30 11:55:38,487 | INFO | epoch=6 train_huber=0.034316 val_MAE=3.43163% precision=bfloat16
+2026-11-30 11:55:39,719 | INFO | epoch=7 train_huber=0.034345 val_MAE=3.43452% precision=bfloat16
+2026-11-30 11:55:41,035 | INFO | epoch=8 train_huber=0.033823 val_MAE=3.38231% precision=bfloat16
+2026-11-30 11:55:42,403 | INFO | epoch=9 train_huber=0.033490 val_MAE=3.34897% precision=bfloat16
+2026-11-30 11:55:43,792 | INFO | epoch=10 train_huber=0.033458 val_MAE=3.34576% precision=bfloat16
+2026-11-30 11:55:45,140 | INFO | epoch=11 train_huber=0.033103 val_MAE=3.31033% precision=bfloat16
+2026-11-30 11:55:46,473 | INFO | epoch=12 train_huber=0.032600 val_MAE=3.26004% precision=bfloat16
+2026-11-30 11:55:47,809 | INFO | epoch=13 train_huber=0.032796 val_MAE=3.27958% precision=bfloat16
+2026-11-30 11:55:49,136 | INFO | epoch=14 train_huber=0.032207 val_MAE=3.22067% precision=bfloat16
+2026-11-30 11:55:50,431 | INFO | epoch=15 train_huber=0.032169 val_MAE=3.21693% precision=bfloat16
+2026-11-30 11:55:51,770 | INFO | epoch=16 train_huber=0.031942 val_MAE=3.19417% precision=bfloat16
+2026-11-30 11:55:53,073 | INFO | epoch=17 train_huber=0.031134 val_MAE=3.11336% precision=bfloat16
+2026-11-30 11:55:54,494 | INFO | epoch=18 train_huber=0.032063 val_MAE=3.20627% precision=bfloat16
+2026-11-30 11:55:54,578 | INFO | Held-out test: MAE=4.0521% RMSE=5.3111% R2=-0.1163 direction hit rate=50.1%; training-median baseline MAE=4.5242%.
+2026-11-30 11:55:54,578 | INFO | Saved event model and held-out predictions under C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model.
+2026-11-30 12:54:10,197 | INFO | Final fit on 3133 event-stock samples through 2024-08-01; untouched test begins 2024-10-04; GPU=NVIDIA GeForce RTX 3050 6GB Laptop GPU, AMP=bfloat16, epochs=7.
+2026-11-30 12:54:13,437 | INFO | epoch=1 train_total=0.46662 train_huber=0.05124 train_direction_bce=0.69229 precision=bfloat16
+2026-11-30 12:54:14,448 | INFO | epoch=2 train_total=0.44749 train_huber=0.03984 train_direction_bce=0.67941 precision=bfloat16
+2026-11-30 12:54:15,408 | INFO | epoch=3 train_total=0.43680 train_huber=0.03638 train_direction_bce=0.66737 precision=bfloat16
+2026-11-30 12:54:16,337 | INFO | epoch=4 train_total=0.43001 train_huber=0.03578 train_direction_bce=0.65705 precision=bfloat16
+2026-11-30 12:54:17,280 | INFO | epoch=5 train_total=0.42663 train_huber=0.03518 train_direction_bce=0.65241 precision=bfloat16
+2026-11-30 12:54:18,403 | INFO | epoch=6 train_total=0.42124 train_huber=0.03478 train_direction_bce=0.64410 precision=bfloat16
+2026-11-30 12:54:19,345 | INFO | epoch=7 train_total=0.41245 train_huber=0.03361 train_direction_bce=0.63140 precision=bfloat16
+2026-11-30 12:54:19,558 | INFO | Held-out test: MAE=4.1790% RMSE=5.3638% R2=-0.1385 classifier_hit=48.1% date_weighted_hit=32.6% majority_baseline=58.2%.
+2026-11-30 12:54:19,558 | INFO | Saved event model and held-out predictions under C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model.
+2026-11-30 13:02:32,739 | INFO | Final fit on 3133 event-stock samples through 2024-08-01; untouched test begins 2024-10-04; GPU=NVIDIA GeForce RTX 3050 6GB Laptop GPU, AMP=bfloat16, epochs=7.
+2026-11-30 13:02:35,963 | INFO | epoch=1 train_total=0.46662 train_huber=0.05124 train_direction_bce=0.69229 precision=bfloat16
+2026-11-30 13:02:37,237 | INFO | epoch=2 train_total=0.44749 train_huber=0.03984 train_direction_bce=0.67941 precision=bfloat16
+2026-11-30 13:02:38,467 | INFO | epoch=3 train_total=0.43680 train_huber=0.03638 train_direction_bce=0.66737 precision=bfloat16
+2026-11-30 13:02:39,468 | INFO | epoch=4 train_total=0.43001 train_huber=0.03578 train_direction_bce=0.65705 precision=bfloat16
+2026-11-30 13:02:40,528 | INFO | epoch=5 train_total=0.42663 train_huber=0.03518 train_direction_bce=0.65241 precision=bfloat16
+2026-11-30 13:02:41,438 | INFO | epoch=6 train_total=0.42124 train_huber=0.03478 train_direction_bce=0.64410 precision=bfloat16
+2026-11-30 13:02:42,401 | INFO | epoch=7 train_total=0.41245 train_huber=0.03361 train_direction_bce=0.63140 precision=bfloat16
+2026-11-30 13:02:42,651 | INFO | Held-out test: MAE=4.1790% RMSE=5.3638% R2=-0.1385 classifier_hit=48.1% date_weighted_hit=32.6% majority_baseline=58.2%.
+2026-11-30 13:02:42,651 | INFO | Saved event model and held-out predictions under C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model.
+2026-11-30 16:00:37,618 | INFO | Final fit on 3133 event-instrument rows through 2024-08-01; chronological test begins 2024-10-04; GPU=NVIDIA GeForce RTX 3050 6GB Laptop GPU, AMP=bfloat16, epochs=8.
+2026-11-30 16:00:47,340 | INFO | epoch=1 total=1.31849 market_huber=0.03138 excess_huber=0.07313 direction_ce=1.01165 precision=bfloat16
+2026-11-30 16:00:49,528 | INFO | epoch=2 total=1.26361 market_huber=0.02029 excess_huber=0.04074 direction_ce=1.00215 precision=bfloat16
+2026-11-30 16:00:51,881 | INFO | epoch=3 total=1.24971 market_huber=0.01616 excess_huber=0.03250 direction_ce=1.00087 precision=bfloat16
+2026-11-30 16:00:54,303 | INFO | epoch=4 total=1.23932 market_huber=0.01441 excess_huber=0.03060 direction_ce=0.99526 precision=bfloat16
+2026-11-30 16:00:58,679 | INFO | epoch=5 total=1.23366 market_huber=0.01333 excess_huber=0.03023 direction_ce=0.99176 precision=bfloat16
+2026-11-30 16:01:02,059 | INFO | epoch=6 total=1.22662 market_huber=0.00860 excess_huber=0.03026 direction_ce=0.98980 precision=bfloat16
+2026-11-30 16:01:04,502 | INFO | epoch=7 total=1.22778 market_huber=0.00841 excess_huber=0.03022 direction_ce=0.99096 precision=bfloat16
+2026-11-30 16:01:06,644 | INFO | epoch=8 total=1.22136 market_huber=0.00927 excess_huber=0.03013 direction_ce=0.98497 precision=bfloat16
+2026-11-30 16:03:19,841 | INFO | Final fit on 3133 event-instrument rows through 2024-08-01; chronological test begins 2024-10-04; GPU=NVIDIA GeForce RTX 3050 6GB Laptop GPU, AMP=bfloat16, epochs=8.
+2026-11-30 16:03:27,555 | INFO | epoch=1 total=1.31849 market_huber=0.03138 excess_huber=0.07313 direction_ce=1.01165 precision=bfloat16
+2026-11-30 16:03:29,042 | INFO | epoch=2 total=1.26361 market_huber=0.02029 excess_huber=0.04074 direction_ce=1.00215 precision=bfloat16
+2026-11-30 16:03:30,561 | INFO | epoch=3 total=1.24971 market_huber=0.01616 excess_huber=0.03250 direction_ce=1.00087 precision=bfloat16
+2026-11-30 16:03:32,124 | INFO | epoch=4 total=1.23932 market_huber=0.01441 excess_huber=0.03060 direction_ce=0.99526 precision=bfloat16
+2026-11-30 16:03:33,757 | INFO | epoch=5 total=1.23366 market_huber=0.01333 excess_huber=0.03023 direction_ce=0.99176 precision=bfloat16
+2026-11-30 16:03:35,365 | INFO | epoch=6 total=1.22662 market_huber=0.00860 excess_huber=0.03026 direction_ce=0.98980 precision=bfloat16
+2026-11-30 16:03:37,626 | INFO | epoch=7 total=1.22778 market_huber=0.00841 excess_huber=0.03022 direction_ce=0.99096 precision=bfloat16
+2026-11-30 16:03:39,340 | INFO | epoch=8 total=1.22136 market_huber=0.00927 excess_huber=0.03013 direction_ce=0.98497 precision=bfloat16
+2026-11-30 16:03:45,625 | INFO | Chronological test: stock MAE=3.9320% RMSE=5.2980% R2=-0.0980 3-class balanced_accuracy=24.8% macro_F1=24.0% majority_baseline=33.3%.
+2026-11-30 16:03:45,625 | INFO | Saved event model and held-out predictions under C:\Users\asus\OneDrive\Desktop\Time series project\artifacts\event_model.

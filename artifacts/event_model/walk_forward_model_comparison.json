@@ -1,0 +1,107 @@
+{
+  "method": "Expanding chronological windows grouped by event date; five-session boundary purge; no final test rows.",
+  "tpe_trials_each_used_one_validation_block": true,
+  "candidate_trials": [
+    27,
+    18,
+    22
+  ],
+  "selected_trial": 27,
+  "selection_rule": "highest mean market-relative 3-class balanced accuracy; macro-F1 and raw-return MAE break ties",
+  "candidate_summary": {
+    "27": {
+      "mean_balanced_accuracy": 0.3675305523442556,
+      "std_balanced_accuracy": 0.03147657645631073,
+      "mean_macro_f1": 0.3264342543883841,
+      "mean_stock_return_mae": 0.08107319474220276,
+      "folds": 3,
+      "params": {
+        "embed_dim": 64,
+        "num_heads": 2,
+        "ff_dim": 128,
+        "num_layers": 1,
+        "dropout": 0.3640047811346125,
+        "learning_rate": 0.0007574520519293559,
+        "batch_size": 16,
+        "weight_decay": 0.0001520318173027696,
+        "classification_loss_weight": 1.2
+      }
+    },
+    "18": {
+      "mean_balanced_accuracy": 0.34460637610354583,
+      "std_balanced_accuracy": 0.0077562263566528546,
+      "mean_macro_f1": 0.27752021422198375,
+      "mean_stock_return_mae": 0.11072791367769241,
+      "folds": 3,
+      "params": {
+        "embed_dim": 16,
+        "num_heads": 2,
+        "ff_dim": 32,
+        "num_layers": 1,
+        "dropout": 0.16541050048046782,
+        "learning_rate": 0.0003889717687180659,
+        "batch_size": 16,
+        "weight_decay": 0.00013368320654746687,
+        "classification_loss_weight": 0.8
+      }
+    },
+    "22": {
+      "mean_balanced_accuracy": 0.34598490452913544,
+      "std_balanced_accuracy": 0.009549210020594015,
+      "mean_macro_f1": 0.2975846218029746,
+      "mean_stock_return_mae": 0.08774936944246292,
+      "folds": 3,
+      "params": {
+        "embed_dim": 16,
+        "num_heads": 2,
+        "ff_dim": 32,
+        "num_layers": 1,
+        "dropout": 0.20766678087797785,
+        "learning_rate": 0.0001775962577226193,
+        "batch_size": 16,
+        "weight_decay": 0.0002957016263041063,
+        "classification_loss_weight": 0.8
+      }
+    }
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "validation_start": "2018-02-01",
+      "validation_end": "2020-02-01",
+      "training_event_dates": 30,
+      "validation_event_dates": 12
+    },
+    {
+      "fold": 2,
+      "validation_start": "2020-02-24",
+      "validation_end": "2022-05-04",
+      "training_event_dates": 42,
+      "validation_event_dates": 12
+    },
+    {
+      "fold": 3,
+      "validation_start": "2022-06-15",
+      "validation_end": "2024-08-01",
+      "training_event_dates": 54,
+      "validation_event_dates": 13
+    }
+  ],
+  "baseline_summary": {
+    "Histogram gradient boosting": {
+      "balanced_accuracy": 0.351214484402576,
+      "macro_f1": 0.34664199471815144,
+      "date_weighted_accuracy": 0.3628741612575199
+    },
+    "Logistic regression": {
+      "balanced_accuracy": 0.3656153807805967,
+      "macro_f1": 0.3521422041457318,
+      "date_weighted_accuracy": 0.3621601198671867
+    },
+    "Majority baseline": {
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_f1": 0.1887443137375583,
+      "date_weighted_accuracy": 0.3951190298359751
+    }
+  }
+}

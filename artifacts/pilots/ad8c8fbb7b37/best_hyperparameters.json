@@ -1,0 +1,22 @@
+{
+  "best_params": {
+    "embed_dim": 64,
+    "num_heads": 2,
+    "ff_dim": 128,
+    "num_layers": 3,
+    "dropout": 0.10514612357395062,
+    "learning_rate": 0.002708160864249967,
+    "batch_size": 16,
+    "weight_decay": 3.549878832196506e-06
+  },
+  "best_value": 0.5634397852922259,
+  "completed_trials": 1,
+  "target_total_trials": 1,
+  "study_name": "nifty500_transformer_tpe_walk_forward_ad8c8fbb7b37",
+  "updated_at": "2026-11-29T13:03:09",
+  "dataset_signature": "ad8c8fbb7b37",
+  "pilot_run": true,
+  "ticker_count": 3,
+  "start_date": "2024-01-01",
+  "end_date_exclusive": "2025-01-01"
+}

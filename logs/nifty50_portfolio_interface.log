@@ -1,0 +1,10 @@
+2026-11-30 14:51:12,111 | INFO | Fetching/backfilling prices for 2/2 instruments from 1995-11-03; cached data remain available if a provider request fails.
+2026-11-30 14:59:11,881 | INFO | Fetching/backfilling prices for 4/4 instruments from 1995-11-03; cached data remain available if a provider request fails.
+2026-11-30 16:15:41,110 | INFO | Fetching/backfilling prices for 2/2 instruments from 1995-11-03; cached data remain available if a provider request fails.
+2026-11-30 16:16:53,042 | WARNING | No price rows returned for ^NSEI (attempt 1/3).
+2026-11-30 16:17:01,958 | WARNING | No price rows returned for ADANIENT.NS (attempt 1/3).
+2026-11-30 16:17:49,452 | INFO | Fetching/backfilling prices for 2/2 instruments from 1995-11-03; cached data remain available if a provider request fails.
+2026-12-02 10:51:19,472 | INFO | Fetching/backfilling prices for 3/3 instruments from 1995-11-03; cached data remain available if a provider request fails.
+2026-12-02 11:08:06,478 | INFO | Fetching/backfilling prices for 3/3 instruments from 1995-11-03; cached data remain available if a provider request fails.
+2026-12-02 11:26:51,796 | INFO | Fetching/backfilling prices for 6/6 instruments from 1995-11-03; cached data remain available if a provider request fails.
+2026-12-02 11:27:41,459 | INFO | Fetching/backfilling prices for 6/6 instruments from 1995-11-03; cached data remain available if a provider request fails.
